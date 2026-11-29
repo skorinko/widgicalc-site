@@ -1,0 +1,21 @@
+---
+title: "Mac Calculator Guides: Widgets, Percent and VAT | WidgiCalc"
+description: "Short guides for calculating on a Mac: put a calculator widget on the desktop or in Notification Center, fix dimmed widgets, and use the percent and tax keys."
+h1: Guides
+schema: []
+---
+<article class="doc">
+  <h1>Guides</h1>
+  <p class="answer">Short, practical guides for calculating on a Mac: putting a calculator widget on the desktop or in Notification Center, keeping widgets in full color, and getting percent and VAT right.</p>
+  <div class="cards-links">
+    {%- for g in collections.guide | sort(false, false, "data.order") %}{% if g.data.short %}
+    <a href="{{ g.url }}"><strong>{{ g.data.h1 or g.data.title }}</strong><span>{{ g.data.description }}</span></a>
+    {%- endif %}{% endfor %}
+  </div>
+  <h2>Comparisons</h2>
+  <div class="cards-links">
+    {%- for g in collections.compare | sort(false, false, "data.order") %}{% if g.data.short %}
+    <a href="{{ g.url }}"><strong>{{ g.data.h1 or g.data.title }}</strong><span>{{ g.data.description }}</span></a>
+    {%- endif %}{% endfor %}
+  </div>
+</article>

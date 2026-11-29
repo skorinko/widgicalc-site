@@ -47,7 +47,8 @@ function jsonld({ locale, t, title, description, url, schema = [], faq, crumbs, 
   };
   const graph = [];
   const pageNode = {
-    "@type": schema.includes("article") ? "Article" : faq && schema.includes("faq") ? "FAQPage" : "WebPage",
+    // An article with questions is both an Article and an FAQPage, so its Question entities have a valid parent.
+    "@type": schema.includes("article") ? (faq && schema.includes("faq") ? ["Article", "FAQPage"] : "Article") : faq && schema.includes("faq") ? "FAQPage" : "WebPage",
     "@id": `${abs(url)}#page`,
     url: abs(url),
     name: title,

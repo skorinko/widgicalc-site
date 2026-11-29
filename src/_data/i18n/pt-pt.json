@@ -9,6 +9,8 @@
     "support": "Suporte"
   },
   "footer": {
+    "guides": "Guias",
+    "compare": "Comparações",
     "home": "Início",
     "pricing": "Preço",
     "faq": "Perguntas frequentes",
@@ -77,12 +79,12 @@
   "hubs": {
     "widget": {
       "title": "Widget de calculadora para Mac: teclas na secretária",
-      "description": "O macOS não tem widget de calculadora. O WidgiCalc acrescenta um: calculadora completa com teclas que clica na secretária ou no Centro de notificações.",
+      "description": "O macOS não tem um widget de calculadora para fazer cálculos. O WidgiCalc acrescenta um: um teclado completo na secretária ou no Centro de notificações.",
       "h1": "Um widget de calculadora para Mac",
-      "answer": "O macOS não tem um widget de calculadora próprio. O WidgiCalc acrescenta um: um widget grande com teclado completo que clica diretamente na secretária ou no Centro de notificações, sem abrir nenhuma app. É gratuito e funciona no macOS 15 ou posterior.",
+      "answer": "O macOS não tem um widget de calculadora onde possa fazer cálculos. O WidgiCalc acrescenta um: um widget grande com teclado completo que clica diretamente na secretária ou no Centro de notificações, sem abrir nenhuma app. É gratuito e funciona no macOS 15 ou posterior.",
       "imageAlt": "O widget de calculadora WidgiCalc na secretária do Mac",
       "sections": [
-        ["O macOS tem um widget de calculadora?", "<p>Não. O macOS inclui a app Calculadora, e o Spotlight responde a uma conta rápida, mas não existe nenhum widget onde possa fazer cálculos. Os widgets do Mac só podiam mostrar informação até o macOS 14 lhes permitir ter botões. O WidgiCalc tira partido disso: cada tecla é um botão a sério no widget, por isso calcula sem abrir nada.</p>"],
+        ["O macOS tem um widget de calculadora?", "<p>Não, pelo menos nenhum onde possa fazer cálculos. O macOS inclui a app Calculadora, e o Spotlight responde a uma conta rápida. O macOS 27 acrescenta um controlo da Calculadora para o Centro de controlo e a barra de menus, mas só abre a app Calculadora. Os widgets do Mac só podiam mostrar informação até o macOS 14 lhes permitir ter botões. O WidgiCalc tira partido disso: cada tecla é um botão a sério no widget, por isso calcula sem abrir nada.</p>"],
         ["Como adicionar o widget de calculadora à secretária", "<ol class=\"steps\"><li>Abra o WidgiCalc uma vez depois de o descarregar.</li><li>Clique na secretária com a tecla Control premida e escolha <strong>Editar widgets</strong>.</li><li>Procure <strong>WidgiCalc</strong> e arraste o widget para a secretária. Se clicar nele em vez de o arrastar, é adicionado ao Centro de notificações.</li></ol><p>O widget e a janela do WidgiCalc partilham a mesma calculadora, por isso um cálculo que comece num continua no outro.</p>"],
         ["O que o widget consegue fazer", "<ul><li>O teclado completo: algarismos, + − × ÷, percentagem, ⌫, C e AC.</li><li>Decimais exatos: 0.1 + 0.2 dá 0.3, e não 0.30000000000000004.</li><li>Multiplicação e divisão antes da adição e da subtração: 2 + 3 × 4 = 14.</li><li>Percentagens tal como as diz: 100 + 15% = 115.</li><li>A expressão continua visível por cima do resultado.</li><li>Clique no visor para copiar o resultado.</li></ul>"],
         ["Porque é que o meu widget aparece cinzento?", "<p>O macOS atenua os widgets da secretária enquanto outra app está em primeiro plano. Para manter a calculadora a cores, abra Definições do Sistema › Secretária e Dock e defina <strong>Atenuar widgets na secretária</strong> como Nunca. O widget também acompanha os aspetos colorido e transparente dos widgets do macOS.</p>"],
@@ -168,7 +170,7 @@
     "h1": "Perguntas frequentes",
     "items": [
       ["O que é o WidgiCalc?", "Uma calculadora para Mac que funciona diretamente num widget da secretária, na barra de menus e numa janela. Clica nas teclas do widget diretamente na secretária ou no Centro de notificações, sem abrir nenhuma app."],
-      ["O macOS tem um widget de calculadora?", "Não. O macOS tem a app Calculadora e contas rápidas no Spotlight, mas nenhum widget onde possa fazer cálculos. O WidgiCalc acrescenta um."],
+      ["O macOS tem um widget de calculadora?", "Não, pelo menos nenhum onde possa fazer cálculos. O macOS tem a app Calculadora e contas rápidas no Spotlight, e o macOS 27 acrescenta um controlo da Calculadora que abre a app. O WidgiCalc acrescenta um widget com um teclado que funciona a sério."],
       ["O WidgiCalc é gratuito?", "Sim. A calculadora, o widget e a calculadora da barra de menus são gratuitos. Mais quatro estilos, as teclas de memória, IVA, 00 e Colar, o histórico, um atalho de teclado e Manter sobre outras janelas são gratuitos durante 14 dias; depois, um desbloqueio único de 2,99 € / 2,99 US$. Sem subscrição."],
       ["Como adiciono o widget?", "Abra o WidgiCalc uma vez, clique na secretária com a tecla Control premida, escolha Editar widgets, procure WidgiCalc e arraste o widget para a secretária."],
       ["Como funcionam as percentagens?", "Depois de + ou −, a percentagem é uma percentagem do que vem antes: 100 + 15% = 115 e 100 − 20% = 80. Depois de × ou ÷, ou sozinha, divide por 100: 100 × 20% = 20."],

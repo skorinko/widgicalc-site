@@ -9,6 +9,8 @@
     "support": "Assistenza"
   },
   "footer": {
+    "guides": "Guide",
+    "compare": "Confronti",
     "home": "Home",
     "pricing": "Prezzi",
     "faq": "FAQ",
@@ -77,12 +79,12 @@
   "hubs": {
     "widget": {
       "title": "Widget calcolatrice per Mac: tasti sulla scrivania",
-      "description": "macOS non ha un widget calcolatrice. WidgiCalc lo aggiunge: una calcolatrice completa con tasti da cliccare sulla scrivania o nel Centro Notifiche.",
+      "description": "macOS non ha un widget calcolatrice in cui calcolare. WidgiCalc lo aggiunge: un tastierino completo da cliccare sulla scrivania o nel Centro Notifiche.",
       "h1": "Un widget calcolatrice per Mac",
-      "answer": "macOS non ha un widget calcolatrice. WidgiCalc ne aggiunge uno: un widget grande con un tastierino completo su cui fai clic direttamente sulla scrivania o nel Centro Notifiche, senza aprire nessuna app. È gratuito e funziona su macOS 15 e versioni successive.",
+      "answer": "macOS non ha un widget calcolatrice in cui calcolare. WidgiCalc ne aggiunge uno: un widget grande con un tastierino completo su cui fai clic direttamente sulla scrivania o nel Centro Notifiche, senza aprire nessuna app. È gratuito e funziona su macOS 15 e versioni successive.",
       "imageAlt": "Il widget calcolatrice WidgiCalc sulla scrivania del Mac",
       "sections": [
-        ["macOS ha un widget calcolatrice?", "<p>No. macOS include l’app Calcolatrice e Spotlight risponde ai calcoli veloci, ma non c’è un widget in cui calcolare. I widget del Mac potevano solo mostrare informazioni, finché macOS 14 non ha permesso loro di avere pulsanti. WidgiCalc sfrutta proprio questo: ogni tasto è un vero pulsante nel widget, così calcoli senza aprire nulla.</p>"],
+        ["macOS ha un widget calcolatrice?", "<p>Non uno in cui calcolare. macOS include l’app Calcolatrice e Spotlight risponde ai calcoli veloci. macOS 27 aggiunge un controllo Calcolatrice per Centro di Controllo e la barra dei menu, ma si limita ad aprire l’app Calcolatrice. I widget del Mac potevano solo mostrare informazioni, finché macOS 14 non ha permesso loro di avere pulsanti. WidgiCalc sfrutta proprio questo: ogni tasto è un vero pulsante nel widget, così calcoli senza aprire nulla.</p>"],
         ["Come aggiungere il widget calcolatrice alla scrivania", "<ol class=\"steps\"><li>Apri WidgiCalc una volta dopo averlo scaricato.</li><li>Fai clic sulla scrivania tenendo premuto il tasto Ctrl e scegli <strong>Modifica widget</strong>.</li><li>Cerca <strong>WidgiCalc</strong> e trascina il widget sulla scrivania. Se invece fai clic sul widget, viene aggiunto al Centro Notifiche.</li></ol><p>Il widget e la finestra di WidgiCalc condividono la stessa calcolatrice: un calcolo iniziato in uno continua nell’altra.</p>"],
         ["Cosa sa fare il widget", "<ul><li>Il tastierino completo: cifre, + − × ÷, percentuale, ⌫, C e AC.</li><li>Decimali esatti: 0,1 + 0,2 fa 0,3, non 0,30000000000000004.</li><li>Moltiplicazioni e divisioni prima di addizioni e sottrazioni: 2 + 3 × 4 = 14.</li><li>Percentuali come le diresti: 100 + 15% = 115.</li><li>L’espressione resta visibile sopra il risultato.</li><li>Fai clic sul display per copiare il risultato.</li></ul>"],
         ["Perché il mio widget sembra grigio?", "<p>macOS attenua i widget della scrivania quando un’altra app è in primo piano. Per mantenere la calcolatrice a colori, apri Impostazioni di Sistema › Scrivania e Dock e imposta <strong>Attenua i widget sulla scrivania</strong> su Mai. Il widget segue anche gli aspetti colorato e trasparente dei widget di macOS.</p>"],
@@ -168,7 +170,7 @@
     "h1": "Domande frequenti",
     "items": [
       ["Che cos’è WidgiCalc?", "Una calcolatrice per Mac che funziona direttamente in un widget della scrivania, nella barra dei menu e in una finestra. Fai clic sui tasti del widget direttamente sulla scrivania o nel Centro Notifiche, senza aprire nessuna app."],
-      ["macOS ha un widget calcolatrice?", "No. macOS ha l’app Calcolatrice e i calcoli veloci in Spotlight, ma nessun widget in cui calcolare. WidgiCalc ne aggiunge uno."],
+      ["macOS ha un widget calcolatrice?", "Non uno in cui calcolare. macOS ha l’app Calcolatrice e i calcoli veloci in Spotlight, e macOS 27 aggiunge un controllo Calcolatrice che apre l’app. WidgiCalc aggiunge un widget con un tastierino funzionante."],
       ["WidgiCalc è gratuito?", "Sì. La calcolatrice, il widget e la calcolatrice nella barra dei menu sono gratuiti. Altri quattro stili, i tasti memoria, IVA, 00 e incolla, la cronologia, un’abbreviazione da tastiera e Mantieni sopra sono gratuiti per 14 giorni, poi si sbloccano una tantum per 2,99 € / 2,99 US$. Nessun abbonamento."],
       ["Come aggiungo il widget?", "Apri WidgiCalc una volta, fai clic sulla scrivania tenendo premuto il tasto Ctrl, scegli Modifica widget, cerca WidgiCalc e trascina il widget sulla scrivania."],
       ["Come funziona la percentuale?", "Dopo + o −, la percentuale si calcola su ciò che la precede: 100 + 15% = 115 e 100 − 20% = 80. Dopo × o ÷, o da sola, divide per 100: 100 × 20% = 20."],

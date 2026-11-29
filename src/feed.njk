@@ -9,7 +9,7 @@ eleventyExcludeFromCollections: true
     <title>WidgiCalc</title>
     <link>{{ site.url }}/</link>
     <atom:link href="{{ site.url }}/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Releases of WidgiCalc, the calculator widget for Mac.</description>
+    <description>Releases and guides from WidgiCalc, the calculator widget for Mac.</description>
     <language>en</language>
     {%- for r in releases %}
     <item>
@@ -20,5 +20,14 @@ eleventyExcludeFromCollections: true
       <description>{{ r.notes | xmlEscape }}</description>
     </item>
     {%- endfor %}
+    {%- for g in collections.guide | sort(false, false, "data.order") %}{% if g.data.short %}
+    <item>
+      <title>{{ (g.data.h1 or g.data.title) | xmlEscape }}</title>
+      <link>{{ g.url | absolute }}</link>
+      <guid>{{ g.url | absolute }}</guid>
+      <pubDate>{{ g.data.updated | rfc822 }}</pubDate>
+      <description>{{ g.data.description | xmlEscape }}</description>
+    </item>
+    {%- endif %}{% endfor %}
   </channel>
 </rss>

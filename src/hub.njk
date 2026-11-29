@@ -28,6 +28,17 @@
   {%- endfor %}
   <h2>{{ t.home.faqTitle }}</h2>
   {% include "faq.njk" %}
+  {%- if locale.code == "en" %}
+  <h2>Guides</h2>
+  <ul>
+    {%- for g in collections.guide | sort(false, false, "data.order") %}{% if g.data.short %}
+    <li><a href="{{ g.url }}">{{ g.data.h1 or g.data.title }}</a></li>
+    {%- endif %}{% endfor %}
+    {%- for g in collections.compare | sort(false, false, "data.order") %}{% if g.data.short %}
+    <li><a href="{{ g.url }}">{{ g.data.h1 or g.data.title }}</a></li>
+    {%- endif %}{% endfor %}
+  </ul>
+  {%- endif %}
   <p class="updated">{{ t.lastUpdated }}: {{ updated | localDate(locale.code) }}</p>
 </article>
 {% include "facts.njk" %}

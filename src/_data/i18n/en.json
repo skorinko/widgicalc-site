@@ -9,6 +9,8 @@
     "support": "Support"
   },
   "footer": {
+    "guides": "Guides",
+    "compare": "Comparisons",
     "home": "Home",
     "pricing": "Pricing",
     "faq": "FAQ",
@@ -77,12 +79,12 @@
   "hubs": {
     "widget": {
       "title": "Calculator Widget for Mac: Click Keys on Your Desktop",
-      "description": "macOS has no calculator widget. WidgiCalc adds one: a full calculator whose keys you click right on the desktop or in Notification Center.",
+      "description": "macOS has no calculator widget you can calculate in. WidgiCalc adds one: a full keypad you click right on the desktop or in Notification Center.",
       "h1": "A calculator widget for Mac",
-      "answer": "macOS has no calculator widget of its own. WidgiCalc adds one: a large widget with a full keypad that you click right on your desktop or in Notification Center, with no app to open. It's free, and it works on macOS 15 and later.",
+      "answer": "macOS has no calculator widget you can calculate in. WidgiCalc adds one: a large widget with a full keypad that you click right on your desktop or in Notification Center, with no app to open. It's free, and it works on macOS 15 and later.",
       "imageAlt": "The WidgiCalc calculator widget on the Mac desktop",
       "sections": [
-        ["Does macOS have a calculator widget?", "<p>No. macOS comes with the Calculator app, and Spotlight can answer a quick sum, but there is no widget you can calculate in. Widgets on the Mac could only show information until macOS 14 let them have buttons. WidgiCalc uses that: each key is a real button in the widget, so you calculate without opening anything.</p>"],
+        ["Does macOS have a calculator widget?", "<p>Not one you can calculate in. macOS comes with the Calculator app, and Spotlight can answer a quick sum. macOS 27 adds a Calculator control for Control Center and the menu bar, but it only opens the Calculator app. Widgets on the Mac could only show information until macOS 14 let them have buttons. WidgiCalc uses that: each key is a real button in the widget, so you calculate without opening anything.</p>"],
         ["How to add the calculator widget to your desktop", "<ol class=\"steps\"><li>Open WidgiCalc once after you download it.</li><li>Control-click the desktop and choose <strong>Edit Widgets</strong>.</li><li>Search for <strong>WidgiCalc</strong> and drag the widget onto the desktop. Click it instead to add it to Notification Center.</li></ol><p>The widget and the WidgiCalc window share one calculator, so a sum you start in one continues in the other.</p>"],
         ["What the widget can do", "<ul><li>The full keypad: digits, + − × ÷, percent, ⌫, C and AC.</li><li>Exact decimals: 0.1 + 0.2 gives 0.3, not 0.30000000000000004.</li><li>Multiplication and division before addition and subtraction: 2 + 3 × 4 = 14.</li><li>Percent the way you say it: 100 + 15% = 115.</li><li>The expression stays visible above the result.</li><li>Click the display to copy the result.</li></ul>"],
         ["Why does my widget look grey?", "<p>macOS dims desktop widgets while another app is in front. To keep the calculator in full color, open System Settings › Desktop &amp; Dock and set <strong>Dim widgets on desktop</strong> to Never. The widget also follows the tinted and clear widget looks of macOS.</p>"],
@@ -168,7 +170,7 @@
     "h1": "Frequently asked questions",
     "items": [
       ["What is WidgiCalc?", "A Mac calculator that works right inside a desktop widget, in the menu bar and in a window. You click the widget's keys right on your desktop or in Notification Center, with no app to open."],
-      ["Does macOS have a calculator widget?", "No. macOS has the Calculator app and quick sums in Spotlight, but no widget you can calculate in. WidgiCalc adds one."],
+      ["Does macOS have a calculator widget?", "Not one you can calculate in. macOS has the Calculator app and quick sums in Spotlight, and macOS 27 adds a Calculator control that opens the app. WidgiCalc adds a widget with a working keypad."],
       ["Is WidgiCalc free?", "Yes. The calculator, the widget and the menu bar calculator are free. Four more styles, the memory, tax, 00 and paste keys, history, a keyboard shortcut and Keep on Top are free for 14 days, then a one-time unlock of €2.99 / US$2.99. No subscription."],
       ["How do I add the widget?", "Open WidgiCalc once, Control-click the desktop, choose Edit Widgets, search for WidgiCalc and drag the widget onto the desktop."],
       ["How does percent work?", "After + or −, percent is a percent of what comes before it: 100 + 15% = 115 and 100 − 20% = 80. After × or ÷, or on its own, it divides by 100: 100 × 20% = 20."],

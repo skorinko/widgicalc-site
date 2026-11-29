@@ -9,7 +9,7 @@ eleventyExcludeFromCollections: true
 > {{ t.oneLiner }} The calculator, the widget and the menu bar calculator are free. Four more styles, memory, tax, 00 and paste keys, a history of results, a keyboard shortcut and Keep on Top are included for the first {{ site.trialDays }} days, then need a one-time unlock of €{{ site.price.eur }} / US${{ site.price.usd }} (no subscription). Requires macOS {{ site.minMacOS }} or later. Current version: {{ site.version }}.
 
 Key facts:
-- macOS has no calculator widget of its own. WidgiCalc adds one: a large widget whose keys you click right on the desktop or in Notification Center, with no window to open.
+- macOS has no calculator widget you can calculate in: the Calculator control macOS 27 adds to Control Center and the menu bar only opens the Calculator app. WidgiCalc adds one: a large widget whose keys you click right on the desktop or in Notification Center, with no window to open.
 - The same calculator is in a window and behind a menu bar icon, with keyboard input, and can be opened from any app with a keyboard shortcut.
 - Exact decimal arithmetic (0.1 + 0.2 = 0.3). Multiplication and division come before addition and subtraction (2 + 3 × 4 = 14). Percent works the way people say it (100 + 15% = 115). Pressing = again repeats the last step.
 - Five styles: Graphite (free), Paper, Midnight, Retro and Forest. The widget follows the style chosen in the app and the tinted and clear widget looks of macOS.
@@ -27,6 +27,16 @@ Key facts:
 - [Support]({{ site.url }}/support/): adding the widget, dimmed widgets, keys and rules
 - [Release notes]({{ site.url }}/changelog/)
 - [Press kit]({{ site.url }}/press/): fact sheet, descriptions, images
+
+## Guides
+{%- for g in collections.guide | sort(false, false, "data.order") %}{% if g.data.short %}
+- [{{ (g.data.h1 or g.data.title) | safe }}]({{ g.url | absolute }}): {{ g.data.description | safe }}
+{%- endif %}{% endfor %}
+
+## Comparisons
+{%- for g in collections.compare | sort(false, false, "data.order") %}{% if g.data.short %}
+- [{{ (g.data.h1 or g.data.title) | safe }}]({{ g.url | absolute }}): {{ g.data.description | safe }}
+{%- endif %}{% endfor %}
 
 ## Other languages
 {%- for l in site.locales %}{% if l.code != "en" %}

@@ -9,6 +9,8 @@
     "support": "Support"
   },
   "footer": {
+    "guides": "Anleitungen",
+    "compare": "Vergleiche",
     "home": "Startseite",
     "pricing": "Preise",
     "faq": "FAQ",
@@ -77,12 +79,12 @@
   "hubs": {
     "widget": {
       "title": "Rechner-Widget für Mac: Tasten direkt am Schreibtisch",
-      "description": "macOS hat kein Rechner-Widget. WidgiCalc bringt eins: ein vollwertiger Rechner, den du direkt am Schreibtisch oder in der Mitteilungszentrale klickst.",
+      "description": "macOS hat kein Rechner-Widget, in dem du rechnen kannst. WidgiCalc bringt eins: ein volles Tastenfeld am Schreibtisch oder in der Mitteilungszentrale.",
       "h1": "Ein Rechner-Widget für den Mac",
-      "answer": "macOS hat kein eigenes Rechner-Widget. WidgiCalc bringt eins mit: ein großes Widget mit vollständigem Tastenfeld, das du direkt auf dem Schreibtisch oder in der Mitteilungszentrale klickst, ohne eine App zu öffnen. Es ist kostenlos und läuft ab macOS 15.",
+      "answer": "macOS hat kein Rechner-Widget, in dem du rechnen kannst. WidgiCalc bringt eins mit: ein großes Widget mit vollständigem Tastenfeld, das du direkt auf dem Schreibtisch oder in der Mitteilungszentrale klickst, ohne eine App zu öffnen. Es ist kostenlos und läuft ab macOS 15.",
       "imageAlt": "Das WidgiCalc-Rechner-Widget auf dem Mac-Schreibtisch",
       "sections": [
-        ["Hat macOS ein Rechner-Widget?", "<p>Nein. macOS bringt die App „Rechner“ mit, und Spotlight beantwortet schnelle Rechnungen, aber es gibt kein Widget, in dem du rechnen kannst. Widgets auf dem Mac konnten nur Informationen anzeigen, bis macOS 14 ihnen Tasten erlaubt hat. WidgiCalc nutzt genau das: Jede Taste ist ein echter Knopf im Widget, du rechnest also, ohne etwas zu öffnen.</p>"],
+        ["Hat macOS ein Rechner-Widget?", "<p>Keins, in dem du rechnen kannst. macOS bringt die App „Rechner“ mit, und Spotlight beantwortet schnelle Rechnungen. macOS 27 fügt ein Rechner-Steuerelement für das Kontrollzentrum und die Menüleiste hinzu, das aber nur die App „Rechner“ öffnet. Widgets auf dem Mac konnten nur Informationen anzeigen, bis macOS 14 ihnen Tasten erlaubt hat. WidgiCalc nutzt genau das: Jede Taste ist ein echter Knopf im Widget, du rechnest also, ohne etwas zu öffnen.</p>"],
         ["So fügst du das Rechner-Widget zum Schreibtisch hinzu", "<ol class=\"steps\"><li>Öffne WidgiCalc einmal, nachdem du es heruntergeladen hast.</li><li>Klicke bei gedrückter Taste „ctrl“ auf den Schreibtisch und wähle <strong>Widgets bearbeiten</strong>.</li><li>Suche nach <strong>WidgiCalc</strong> und zieh das Widget auf den Schreibtisch. Klickst du es stattdessen an, landet es in der Mitteilungszentrale.</li></ol><p>Das Widget und das WidgiCalc-Fenster teilen sich einen Rechner: Eine Rechnung, die du im einen beginnst, geht im anderen weiter.</p>"],
         ["Was das Widget kann", "<ul><li>Das vollständige Tastenfeld: Ziffern, + − × ÷, Prozent, ⌫, C und AC.</li><li>Exakte Dezimalzahlen: 0,1 + 0,2 ergibt 0,3, nicht 0,30000000000000004.</li><li>Punkt vor Strich: Mal und Geteilt kommen vor Plus und Minus, also 2 + 3 × 4 = 14.</li><li>Prozent so, wie man es sagt: 100 + 15% = 115.</li><li>Die Rechnung bleibt über dem Ergebnis sichtbar.</li><li>Klicke auf die Anzeige, um das Ergebnis zu kopieren.</li></ul>"],
         ["Warum sieht mein Widget grau aus?", "<p>macOS blendet Schreibtisch-Widgets ab, während eine andere App im Vordergrund ist. Damit der Rechner in voller Farbe bleibt, öffne Systemeinstellungen › Schreibtisch &amp; Dock und stelle <strong>Widgets auf dem Schreibtisch abblenden</strong> auf „Nie“. Das Widget passt sich auch den getönten und klaren Widget-Darstellungen von macOS an.</p>"],
@@ -168,7 +170,7 @@
     "h1": "Häufige Fragen",
     "items": [
       ["Was ist WidgiCalc?", "Ein Rechner für den Mac, der direkt in einem Schreibtisch-Widget, in der Menüleiste und in einem Fenster funktioniert. Du klickst die Tasten des Widgets direkt auf dem Schreibtisch oder in der Mitteilungszentrale, ohne eine App zu öffnen."],
-      ["Hat macOS ein Rechner-Widget?", "Nein. macOS hat die App „Rechner“ und schnelle Rechnungen in Spotlight, aber kein Widget, in dem du rechnen kannst. WidgiCalc bringt eins mit."],
+      ["Hat macOS ein Rechner-Widget?", "Keins, in dem du rechnen kannst. macOS hat die App „Rechner“ und schnelle Rechnungen in Spotlight, und macOS 27 fügt ein Rechner-Steuerelement hinzu, das die App öffnet. WidgiCalc bringt ein Widget mit einem funktionierenden Tastenfeld."],
       ["Ist WidgiCalc kostenlos?", "Ja. Der Rechner, das Widget und der Rechner in der Menüleiste sind kostenlos. Vier weitere Stile, die Speicher-, Steuer-, 00- und Einsetzen-Tasten, der Verlauf, ein Tastaturkurzbefehl und „Über anderen Fenstern halten“ sind 14 Tage lang kostenlos, danach schaltest du sie einmalig für 2,99 € / 2,99 US$ frei. Kein Abo."],
       ["Wie füge ich das Widget hinzu?", "Öffne WidgiCalc einmal, klicke bei gedrückter Taste „ctrl“ auf den Schreibtisch, wähle „Widgets bearbeiten“, suche nach WidgiCalc und zieh das Widget auf den Schreibtisch."],
       ["Wie funktioniert Prozent?", "Nach + oder − ist Prozent ein Prozentsatz dessen, was davor steht: 100 + 15% = 115 und 100 − 20% = 80. Nach × oder ÷ oder allein teilt es durch 100: 100 × 20% = 20."],
