@@ -1,7 +1,7 @@
 // Paddle checkout for /buy/ (src/buy.njk, in every site language). Paddle is the Merchant of Record; after payment,
 // the license Worker (~/Workers/license-worker, shared with Mailkin and Whoships) emails a WidgiCalc key (WC1-...).
 // Sandbox runs on localhost or with ?sandbox in the URL: test purchases whose keys only debug builds accept.
-// Live: the price ~/calculator-widget-app/tools/paddle-catalog.py made. After changing this file, bump ?v= in src/buy.njk.
+// Live: the price ~/widgicalc/tools/paddle-catalog.py made. After changing this file, bump ?v= in src/buy.njk.
 (function () {
   // Client-side tokens of the Paddle account the three apps share; safe to publish.
   var LIVE = { token: "live_3a65ae1bd0680dd040109a77e9b", priceId: "pri_01m8kwstjg7k2xt5kq5n7r93sx" };

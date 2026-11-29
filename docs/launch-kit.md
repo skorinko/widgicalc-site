@@ -14,7 +14,7 @@ file together.
 - [x] **Search Console and Bing** are set up and the sitemap is submitted (2026-11-29).
 - [ ] **The App Store version** (1.1) is approved, so posts can link both. Until then, link the website only.
 - [ ] **Images:** `assets/img/hero.png` (widget on the desktop) and `assets/img/styles.png` (five styles),
-      the App Store screenshots in `~/calculator-widget-app/app-store/screenshots/`, and a 20-second screen
+      the App Store screenshots in `~/widgicalc/app-store/screenshots/`, and a 20-second screen
       recording of clicking a sum in the widget (script below).
 - [ ] Spread the posts over a week (Product Hunt one day, Reddit another), so you can answer every comment.
 
