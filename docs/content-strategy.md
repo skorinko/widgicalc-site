@@ -92,11 +92,9 @@ comparisons (2026-11-29).
 
 **Owner's steps:**
 
-- [ ] **Google Search Console:** add a Domain property `widgicalc.app`, add the TXT record it shows in
-      Cloudflare DNS, verify, then submit `https://widgicalc.app/sitemap.xml` and request indexing for `/`,
-      `/calculator-widget-mac/`, `/guides/` and `/de/`.
-- [ ] **Bing Webmaster Tools:** "Import from Google Search Console", then submit the sitemap. Bing feeds
-      ChatGPT search and Copilot.
+- [x] **Google Search Console** (2026-11-29): property verified, `https://widgicalc.app/sitemap.xml`
+      submitted. Still worth requesting indexing for `/`, `/calculator-widget-mac/`, `/guides/` and `/de/`.
+- [x] **Bing Webmaster Tools** (2026-11-29): sitemap submitted. Bing feeds ChatGPT search and Copilot.
 - [ ] **Cloudflare:** AI Crawl Control must not block the crawlers robots.txt allows. Consider turning
       off Scrape Shield › Email Address Obfuscation: it shows crawlers and AI assistants "[email
       protected]" instead of the support address (`scripts/indexnow.mjs` already undoes it when comparing).

@@ -11,7 +11,7 @@ file together.
       widgicalc.app, and a live checkout opens at https://widgicalc.app/buy/ (checked 2026-11-29).
 - [ ] **The site is measured.** `assets/analytics.js` is live, and the website section of the PostHog
       dashboard shows visits (see content-strategy.md, Measurement).
-- [ ] **Search Console and Bing** are set up and the sitemap is submitted.
+- [x] **Search Console and Bing** are set up and the sitemap is submitted (2026-11-29).
 - [ ] **The App Store version** (1.1) is approved, so posts can link both. Until then, link the website only.
 - [ ] **Images:** `assets/img/hero.png` (widget on the desktop) and `assets/img/styles.png` (five styles),
       the App Store screenshots in `~/calculator-widget-app/app-store/screenshots/`, and a 20-second screen
