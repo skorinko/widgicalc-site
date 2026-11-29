@@ -29,12 +29,12 @@ Key facts:
 - [Press kit]({{ site.url }}/press/): fact sheet, descriptions, images
 
 ## Guides
-{%- for g in collections.guide | sort(false, false, "data.order") %}{% if g.data.short %}
+{%- for g in collections.guide | byOrder %}{% if g.data.short %}
 - [{{ (g.data.h1 or g.data.title) | safe }}]({{ g.url | absolute }}): {{ g.data.description | safe }}
 {%- endif %}{% endfor %}
 
 ## Comparisons
-{%- for g in collections.compare | sort(false, false, "data.order") %}{% if g.data.short %}
+{%- for g in collections.compare | byOrder %}{% if g.data.short %}
 - [{{ (g.data.h1 or g.data.title) | safe }}]({{ g.url | absolute }}): {{ g.data.description | safe }}
 {%- endif %}{% endfor %}
 

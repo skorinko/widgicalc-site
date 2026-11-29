@@ -8,7 +8,7 @@ schema: []
   <h1>Comparisons</h1>
   <p class="answer">Honest comparisons between WidgiCalc and other ways to calculate on a Mac, including when the other option is the better choice. Facts about other apps were checked on the date shown on each page.</p>
   <div class="cards-links">
-    {%- for g in collections.compare | sort(false, false, "data.order") %}{% if g.data.short %}
+    {%- for g in collections.compare | byOrder %}{% if g.data.short %}
     <a href="{{ g.url }}"><strong>{{ g.data.h1 or g.data.title }}</strong><span>{{ g.data.description }}</span></a>
     {%- endif %}{% endfor %}
   </div>

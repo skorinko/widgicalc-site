@@ -25,13 +25,21 @@
     thanksTo: d.msgThanksTo || " to {email}"
   };
 
-  // Where this buyer came from: the app's buy links add utm_source=widgicalc&utm_medium=app&utm_campaign=<button>.
-  // The license Worker copies them onto the `purchase` analytics event.
-  var attribution = {};
-  ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "ref"].forEach(function (k) {
-    var value = params.get(k);
-    if (value) attribution[k] = value.slice(0, 100);
-  });
+  // Where this buyer came from: the app's buy links add utm_source=widgicalc&utm_medium=app&utm_campaign=<button>;
+  // a visitor who browsed first carries the source in the URL (assets/analytics.js). The license Worker copies
+  // them onto the `purchase` analytics event.
+  function attribution() {
+    var out = {};
+    if (window.widgicalcAttribution) {
+      try { out = window.widgicalcAttribution(); } catch (e) { out = {}; }
+    }
+    ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "ref"].forEach(function (k) {
+      var value = params.get(k);
+      if (value) out[k] = value;
+    });
+    Object.keys(out).forEach(function (k) { out[k] = String(out[k]).slice(0, 100); });
+    return out;
+  }
 
   if (sandbox) {
     Paddle.Environment.set("sandbox");
@@ -42,6 +50,9 @@
     token: config.token,
     checkout: { settings: { displayMode: "overlay", theme: "light", locale: d.paddleLocale || "en", allowLogout: false } },
     eventCallback: function (event) {
+      if (window.posthog && (event.name === "checkout.loaded" || event.name === "checkout.completed")) {
+        posthog.capture(event.name === "checkout.loaded" ? "checkout_opened" : "checkout_completed", { sandbox: sandbox });
+      }
       if (event.name === "checkout.completed") {
         var email = event.data && event.data.customer && event.data.customer.email;
         status.textContent = text.thanks.replace("{to}", email ? text.thanksTo.replace("{email}", email) : "");
@@ -59,7 +70,7 @@
     if (button.getAttribute("aria-disabled") === "true") return;
     Paddle.Checkout.open({
       items: [{ priceId: config.priceId, quantity: 1 }],
-      customData: Object.assign({ source: "widgicalc.app/buy" }, attribution)
+      customData: Object.assign({ source: "widgicalc.app/buy" }, attribution())
     });
   });
 })();

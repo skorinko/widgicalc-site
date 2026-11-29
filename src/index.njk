@@ -17,10 +17,10 @@
   <h1>{{ t.home.h1 }}</h1>
   <p class="lead">{{ t.home.lead }}</p>
   <div class="ctas">
-    <a class="button" href="/download" data-placement="home_hero">{{ t.cta.download }}</a>
-    <a class="button secondary" href="{{ locale.prefix }}/buy/" data-placement="home_hero">{{ t.cta.pricing }}</a>
+    <a class="button" href="/download" data-track="download" data-placement="home_hero">{{ t.cta.download }}</a>
+    <a class="button secondary" href="{{ locale.prefix }}/buy/" data-track="pricing" data-placement="home_hero">{{ t.cta.pricing }}</a>
   </div>
-  <p class="store-badge"{% if not site.appStoreLive %} hidden{% endif %}><a href="{{ site.appStoreUrl }}"><img src="/assets/mac-app-store-badge.svg" alt="{{ t.cta.appStoreAlt }}" width="156" height="40"></a></p>
+  <p class="store-badge"{% if not site.appStoreLive %} hidden{% endif %}><a href="{{ site.appStoreUrl }}" data-track="appstore" data-placement="home_hero"><img src="/assets/mac-app-store-badge.svg" alt="{{ t.cta.appStoreAlt }}" width="156" height="40"></a></p>
   <p class="note">{{ t.cta.note }}</p>
 </section>
 

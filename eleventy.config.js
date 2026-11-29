@@ -78,6 +78,9 @@ export default function (cfg) {
   cfg.addPassthroughCopy("appcast.xml");
   cfg.addPassthroughCopy("CNAME");
   cfg.addPassthroughCopy({ static: "/" });
+  // Guides and comparisons in their `order` (front matter). Collections are otherwise sorted by file date,
+  // which differs between a local checkout and CI.
+  cfg.addFilter("byOrder", (items) => [...items].sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999) || a.url.localeCompare(b.url)));
 
   // {p} = this locale's URL prefix, and any other values the page passes.
   cfg.addFilter("fmt", function (str, vars = {}) {

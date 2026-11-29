@@ -18,8 +18,8 @@
   <h1>{{ h.h1 }}</h1>
   <p class="answer">{{ h.answer }}</p>
   <div class="ctas left">
-    <a class="button" href="/download" data-placement="{{ placement }}">{{ t.cta.download }}</a>
-    <a class="button secondary" href="{{ locale.prefix }}/buy/" data-placement="{{ placement }}">{{ t.cta.pricing }}</a>
+    <a class="button" href="/download" data-track="download" data-placement="{{ placement }}">{{ t.cta.download }}</a>
+    <a class="button secondary" href="{{ locale.prefix }}/buy/" data-track="pricing" data-placement="{{ placement }}">{{ t.cta.pricing }}</a>
   </div>
   <figure><img src="/assets/img/{{ locale.hub.image }}.png" alt="{{ h.imageAlt }}" width="1440" height="900"></figure>
   {%- for s in h.sections %}
@@ -31,10 +31,10 @@
   {%- if locale.code == "en" %}
   <h2>Guides</h2>
   <ul>
-    {%- for g in collections.guide | sort(false, false, "data.order") %}{% if g.data.short %}
+    {%- for g in collections.guide | byOrder %}{% if g.data.short %}
     <li><a href="{{ g.url }}">{{ g.data.h1 or g.data.title }}</a></li>
     {%- endif %}{% endfor %}
-    {%- for g in collections.compare | sort(false, false, "data.order") %}{% if g.data.short %}
+    {%- for g in collections.compare | byOrder %}{% if g.data.short %}
     <li><a href="{{ g.url }}">{{ g.data.h1 or g.data.title }}</a></li>
     {%- endif %}{% endfor %}
   </ul>
