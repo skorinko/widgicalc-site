@@ -39,7 +39,7 @@ with a `utm_source` so PostHog shows where people came from, e.g.
 - **Languages:** English, German, Spanish, French, Italian, Japanese, Korean, Portuguese (Brazil and
   Portugal), Simplified and Traditional Chinese.
 - **Links:** https://widgicalc.app/ · https://widgicalc.app/press/ (fact sheet, images) ·
-  `brew install --cask skorinko/tap/widgicalc` (once the tap is published, see Homebrew below)
+  `brew install --cask skorinko/tap/widgicalc` (see Homebrew below)
 
 ## Short and medium descriptions
 
@@ -127,13 +127,14 @@ Good subreddits: r/macapps, r/MacOS, r/mac, r/apple (Sunday self-promo threads o
 
 ## Homebrew
 
-The cask is in `docs/homebrew/widgicalc.rb` (passes `brew style` and `brew audit --online`, livecheck
-reads the version from the appcast). Two ways to publish it:
+Published 2026-11-29 in the public tap https://github.com/skorinko/homebrew-tap (`Casks/widgicalc.rb`).
+It passes `brew style` and `brew audit --online`,
+and livecheck reads the version from the appcast.
 
-1. **Own tap (now):** a public repo `skorinko/homebrew-tap` with the file at `Casks/widgicalc.rb`.
-   People install with `brew install --cask skorinko/tap/widgicalc`. Bump `version` and `sha256` after
-   each release (`shasum -a 256` of the new DMG); `auto_updates true` means Sparkle updates installed
-   copies anyway.
+1. **Own tap (now):** people install with `brew install --cask skorinko/tap/widgicalc`. Homebrew 7 only
+   loads casks from trusted taps; naming the cask in full like this trusts it on install. Each
+   `tools/release-direct.sh publish` (app repo) updates `version` and `sha256` in the tap and pushes, via
+   `tools/bump-homebrew-cask.sh`. `auto_updates true` means Sparkle updates installed copies anyway.
 2. **homebrew/cask (later):** Homebrew turns down self-submitted apps that aren't yet notable. Submit once
    WidgiCalc has users and mentions elsewhere; then `brew bump-cask-pr` keeps it current.
 

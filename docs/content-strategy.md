@@ -107,7 +107,8 @@ comparisons (2026-11-29).
 See [launch-kit.md](launch-kit.md) for ready-to-paste copy.
 
 - **Listings (P1):** Product Hunt, AlternativeTo (alternative to Apple Calculator, PCalc, Numi,
-  Soulver), MacUpdate, awesome-mac (Utilities), a Homebrew tap.
+  Soulver), MacUpdate, awesome-mac (Utilities). Homebrew tap published 2026-11-29
+  (`brew install --cask skorinko/tap/widgicalc`).
 - **Communities (ongoing, always disclosed):** r/macapps launch post; answer existing "calculator widget",
   "Notification Center calculator" and "menu bar calculator" threads on Reddit, Apple Community and
   MacRumors forums.
@@ -145,7 +146,8 @@ See [launch-kit.md](launch-kit.md) for ready-to-paste copy.
 4. One off-site action (a listing, an answer, a pitch).
 5. Update `updated` dates only for real changes.
 6. After each release, `tools/release-direct.sh publish` commits the new `appcast.xml` here; the
-   changelog, feed and llms.txt update on deploy. Bump the Homebrew cask's version and sha256.
+   changelog, feed and llms.txt update on deploy, and the Homebrew cask in github.com/skorinko/homebrew-tap
+   is bumped by the same script.
 
 ## 8. Localization notes
 
