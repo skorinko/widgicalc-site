@@ -1,0 +1,187 @@
+{
+  "oneLiner": "WidgiCalc ist ein Rechner für den Mac, der direkt in einem Schreibtisch-Widget, in der Menüleiste und in einem Fenster funktioniert.",
+  "skip": "Zum Inhalt springen",
+  "nav": {
+    "widget": "Widget",
+    "menubar": "Menüleiste",
+    "pricing": "Preise",
+    "faq": "FAQ",
+    "support": "Support"
+  },
+  "footer": {
+    "home": "Startseite",
+    "pricing": "Preise",
+    "faq": "FAQ",
+    "support": "Support",
+    "changelog": "Neuigkeiten",
+    "press": "Pressematerial",
+    "terms": "Nutzungsbedingungen",
+    "refunds": "Rückerstattungsrichtlinie",
+    "privacy": "Datenschutzrichtlinie",
+    "languageLabel": "Sprache",
+    "trademark": "Mac und macOS sind Marken von Apple Inc. WidgiCalc steht in keiner Verbindung zu Apple."
+  },
+  "cta": {
+    "download": "Für Mac herunterladen",
+    "pricing": "Kostenlos · Preise",
+    "note": "Kostenlos, 14 Tage lang mit allen Extras. Erfordert macOS 15 oder neuer. Demnächst im Mac App Store.",
+    "appStoreAlt": "Laden im Mac App Store",
+    "bandTitle": "Hol dir einen Rechner auf den Schreibtisch",
+    "bandText": "Lade WidgiCalc herunter, füge das Widget hinzu und klicke seine Tasten direkt auf dem Schreibtisch. Kein Konto nötig."
+  },
+  "facts": {
+    "title": "WidgiCalc auf einen Blick",
+    "rows": [
+      ["Was es ist", "Ein Rechner für den Mac, der direkt in einem Schreibtisch-Widget, in der Menüleiste und in einem Fenster funktioniert."],
+      ["Wo es funktioniert", "Als großes Widget auf dem Schreibtisch oder in der Mitteilungszentrale, in einem Fenster und über ein Symbol in der Menüleiste. Ein Tastaturkurzbefehl öffnet den Rechner aus jeder App."],
+      ["Rechnen", "Exakte Dezimalzahlen (0,1 + 0,2 = 0,3), Punkt vor Strich, Prozent so, wie man es sagt (100 + 15% = 115), und erneut = zum Wiederholen."],
+      ["Preis", "Kostenlos. Vier weitere Stile, zusätzliche Tasten, Verlauf, der Kurzbefehl und „Über anderen Fenstern halten“ sind 14 Tage lang kostenlos, danach einmalig 2,99 € / 2,99 US$. Kein Abo."],
+      ["Voraussetzungen", "macOS 15 oder neuer. Nur für Mac."],
+      ["Sprachen", "Englisch, Deutsch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Portugiesisch (Brasilien und Portugal) sowie vereinfachtes und traditionelles Chinesisch."],
+      ["Datenschutz", "Deine Berechnungen verlassen nie deinen Mac. Anonyme Nutzungsstatistiken, die du ausschalten kannst, enthalten nie eine Zahl oder ein Ergebnis."]
+    ]
+  },
+  "breadcrumbHome": "Startseite",
+  "lastUpdated": "Zuletzt aktualisiert",
+  "home": {
+    "title": "WidgiCalc: Rechner-Widget für Mac",
+    "description": "Ein echter Rechner als macOS-Widget: Klicke seine Tasten direkt auf dem Schreibtisch oder in der Mitteilungszentrale. Auch in der Menüleiste. Kostenlos.",
+    "iconAlt": "App-Symbol von WidgiCalc",
+    "h1": "Ein Rechner auf deinem Schreibtisch",
+    "lead": "WidgiCalc ist ein echter Rechner in einem macOS-Widget. Klicke seine Tasten direkt auf dem Schreibtisch oder in der Mitteilungszentrale: keine App öffnen, kein Fenster suchen.",
+    "shotHeroAlt": "Das WidgiCalc-Widget auf dem Mac-Schreibtisch mit 1.250 × 12 = 15.000",
+    "cards": [
+      ["Da, wo du bist", "Das Widget liegt auf deinem Schreibtisch oder in der Mitteilungszentrale. Derselbe Rechner öffnet sich über die Menüleiste oder per Tastaturkurzbefehl."],
+      ["Rechnet, wie du es erwartest", "Punkt vor Strich, Prozent, das meint, was du sagst, erneut = zum Wiederholen und exakte Dezimalzahlen: 0,1 + 0,2 ergibt 0,3."],
+      ["Schnell zu klicken", "Jede Taste leuchtet auf, sobald du sie klickst, und jeder Tastendruck kommt in der richtigen Reihenfolge an, egal wie schnell du tippst."],
+      ["Privat", "Deine Berechnungen verlassen nie deinen Mac. Nur anonyme Nutzungsstatistiken, die du ausschalten kannst."]
+    ],
+    "whereTitle": "Drei Wege, ihn zu öffnen",
+    "where": [
+      ["Auf dem Schreibtisch", "Ein großes Widget, dessen Tasten du genau dort klickst, wo es liegt, oder in der Mitteilungszentrale.", "widget"],
+      ["Über die Menüleiste", "Klicke auf das Symbol, um den Rechner einzublenden, und noch einmal, um ihn auszublenden. Oder nutze einen Tastaturkurzbefehl aus jeder App.", "menubar"]
+    ],
+    "stylesTitle": "Fünf Stile",
+    "stylesText": "Graphite, Paper, Midnight, Retro und Forest. Wähle einen in der App, und das Widget zieht mit. Graphite ist kostenlos, die anderen vier gehören zur Freischaltung.",
+    "shotStylesAlt": "Die fünf WidgiCalc-Stile: Graphite, Paper, Midnight, Retro und Forest",
+    "howTitle": "In einer Minute startklar",
+    "howSteps": [
+      "Lade WidgiCalc herunter und bewege es in den Ordner „Programme“.",
+      "Öffne WidgiCalc einmal.",
+      "Klicke bei gedrückter Taste „ctrl“ auf den Schreibtisch, wähle „Widgets bearbeiten“, suche nach WidgiCalc und zieh das Widget auf den Schreibtisch.",
+      "Klicke seine Tasten. Klicke auf die Anzeige, um das Ergebnis zu kopieren."
+    ],
+    "faqTitle": "Fragen",
+    "faqMore": "Weitere Fragen und Antworten"
+  },
+  "hubs": {
+    "widget": {
+      "title": "Rechner-Widget für Mac: Tasten direkt am Schreibtisch",
+      "description": "macOS hat kein Rechner-Widget. WidgiCalc bringt eins: ein vollwertiger Rechner, den du direkt am Schreibtisch oder in der Mitteilungszentrale klickst.",
+      "h1": "Ein Rechner-Widget für den Mac",
+      "answer": "macOS hat kein eigenes Rechner-Widget. WidgiCalc bringt eins mit: ein großes Widget mit vollständigem Tastenfeld, das du direkt auf dem Schreibtisch oder in der Mitteilungszentrale klickst, ohne eine App zu öffnen. Es ist kostenlos und läuft ab macOS 15.",
+      "imageAlt": "Das WidgiCalc-Rechner-Widget auf dem Mac-Schreibtisch",
+      "sections": [
+        ["Hat macOS ein Rechner-Widget?", "<p>Nein. macOS bringt die App „Rechner“ mit, und Spotlight beantwortet schnelle Rechnungen, aber es gibt kein Widget, in dem du rechnen kannst. Widgets auf dem Mac konnten nur Informationen anzeigen, bis macOS 14 ihnen Tasten erlaubt hat. WidgiCalc nutzt genau das: Jede Taste ist ein echter Knopf im Widget, du rechnest also, ohne etwas zu öffnen.</p>"],
+        ["So fügst du das Rechner-Widget zum Schreibtisch hinzu", "<ol class=\"steps\"><li>Öffne WidgiCalc einmal, nachdem du es heruntergeladen hast.</li><li>Klicke bei gedrückter Taste „ctrl“ auf den Schreibtisch und wähle <strong>Widgets bearbeiten</strong>.</li><li>Suche nach <strong>WidgiCalc</strong> und zieh das Widget auf den Schreibtisch. Klickst du es stattdessen an, landet es in der Mitteilungszentrale.</li></ol><p>Das Widget und das WidgiCalc-Fenster teilen sich einen Rechner: Eine Rechnung, die du im einen beginnst, geht im anderen weiter.</p>"],
+        ["Was das Widget kann", "<ul><li>Das vollständige Tastenfeld: Ziffern, + − × ÷, Prozent, ⌫, C und AC.</li><li>Exakte Dezimalzahlen: 0,1 + 0,2 ergibt 0,3, nicht 0,30000000000000004.</li><li>Punkt vor Strich: Mal und Geteilt kommen vor Plus und Minus, also 2 + 3 × 4 = 14.</li><li>Prozent so, wie man es sagt: 100 + 15% = 115.</li><li>Die Rechnung bleibt über dem Ergebnis sichtbar.</li><li>Klicke auf die Anzeige, um das Ergebnis zu kopieren.</li></ul>"],
+        ["Warum sieht mein Widget grau aus?", "<p>macOS blendet Schreibtisch-Widgets ab, während eine andere App im Vordergrund ist. Damit der Rechner in voller Farbe bleibt, öffne Systemeinstellungen › Schreibtisch &amp; Dock und stelle <strong>Widgets auf dem Schreibtisch abblenden</strong> auf „Nie“. Das Widget passt sich auch den getönten und klaren Widget-Darstellungen von macOS an.</p>"],
+        ["Stile für das Widget", "<p>Wähle in der App Graphite, Paper, Midnight, Retro oder Forest, und das Widget zieht kurz darauf mit. Graphite ist kostenlos, die anderen vier gehören zur <a href=\"{p}/buy/\">einmaligen Freischaltung</a> und sind in den ersten 14 Tagen kostenlos.</p>"]
+      ],
+      "faq": [
+        ["Ist das WidgiCalc-Widget kostenlos?", "Ja. Das Widget, das Fenster und der Rechner in der Menüleiste sind kostenlos. Die Extras (vier weitere Stile, zusätzliche Tasten, Verlauf, der Tastaturkurzbefehl und „Über anderen Fenstern halten“) sind 14 Tage lang kostenlos, danach schaltest du sie einmalig für 2,99 € frei."],
+        ["Kann ich Zahlen ins Widget tippen?", "macOS-Widgets nehmen keine Tastatureingaben an, deshalb klickst du die Tasten des Widgets. Um mit der Tastatur zu tippen, öffne denselben Rechner im WidgiCalc-Fenster oder über die Menüleiste."],
+        ["Welche Widget-Größen gibt es?", "Eine: die große Größe, in die das vollständige Tastenfeld in echten Proportionen passt."],
+        ["Funktioniert das Widget in der Mitteilungszentrale?", "Ja. Füge es dem Schreibtisch oder der Mitteilungszentrale hinzu, es funktioniert an beiden Orten gleich."]
+      ]
+    },
+    "menubar": {
+      "title": "Menüleisten-Rechner für Mac mit Tastaturkurzbefehl",
+      "description": "WidgiCalc legt einen Rechner hinter ein Symbol in der Menüleiste deines Mac und einen Tastaturkurzbefehl, derselbe wie im Widget. Kostenlos ab macOS 15.",
+      "h1": "Ein Rechner für die Menüleiste des Mac",
+      "answer": "WidgiCalc legt einen Rechner hinter ein Symbol in der Menüleiste deines Mac: Klicke darauf, um den Rechner einzublenden, und noch einmal, um ihn auszublenden. Ein Tastaturkurzbefehl öffnet ihn aus jeder App, und du tippst auf deiner Tastatur. Es ist derselbe Rechner wie im WidgiCalc-Widget.",
+      "imageAlt": "Der WidgiCalc-Rechner in seinen fünf Stilen",
+      "sections": [
+        ["Den Rechner über die Menüleiste öffnen", "<p>Klicke auf das WidgiCalc-Symbol in der Menüleiste, um den Rechner einzublenden, und noch einmal, um ihn auszublenden. Beim ersten Mal öffnet sich der Rechner unter dem Symbol; schieb ihn an eine beliebige Stelle, und dort bleibt er. WidgiCalc kann in der Menüleiste, im Dock oder an beiden Stellen erscheinen (Einstellungen › Allgemein).</p>"],
+        ["Ein Tastaturkurzbefehl aus jeder App", "<p>Wähle ⌃⌥Space oder ⌃⌥⌘C unter Einstellungen › Allgemein, und der Rechner wird in jeder App ein- oder ausgeblendet. Der Kurzbefehl braucht keine Berechtigung für Bedienungshilfen, und WidgiCalc beobachtet nie, was du in anderen Apps tippst.</p>"],
+        ["Tippen auf der Tastatur", "<ul><li>Ziffern, <strong>+ − * /</strong> und <strong>%</strong> funktionieren wie erwartet.</li><li>Return oder = liefert das Ergebnis, Esc oder C löscht.</li><li>Die Rückschritttaste entfernt die letzte Ziffer.</li><li>⌘C kopiert das Ergebnis und ⌘V setzt eine Zahl ein, in jedem gängigen Format wie 1,234.50 oder 1.234,50.</li></ul>"],
+        ["Immer im Vordergrund", "<p>Aktiviere <strong>Über anderen Fenstern halten</strong>, und der Rechner bleibt sichtbar, während du in einer anderen App arbeitest. Praktisch, wenn du Zahlen aus einer Tabelle oder einer Rechnung übernimmst.</p>"],
+        ["Zusätzliche Tasten und Verlauf", "<p>Füge über dem Tastenfeld Speichertasten (MC, MR, M−, M+), Steuertasten (+MwSt, −MwSt) mit deinem eigenen Steuersatz, eine 00-Taste und eine Einsetzen-Taste hinzu. Der Verlauf speichert deine letzten Ergebnisse; klicke auf eines, um es zu kopieren. Diese Extras gehören zur <a href=\"{p}/buy/\">einmaligen Freischaltung</a> und sind in den ersten 14 Tagen kostenlos.</p>"]
+      ],
+      "faq": [
+        ["Ist der Menüleisten-Rechner kostenlos?", "Ja. Der Rechner in der Menüleiste, das Fenster und das Widget sind kostenlos. Der Tastaturkurzbefehl, „Über anderen Fenstern halten“, zusätzliche Tasten, der Verlauf und vier weitere Stile sind 14 Tage lang kostenlos, danach schaltest du sie einmalig für 2,99 € frei."],
+        ["Läuft WidgiCalc auch ohne Dock-Symbol?", "Ja. Deaktiviere „Im Dock anzeigen“ unter Einstellungen › Allgemein, dann läuft WidgiCalc nur in der Menüleiste."],
+        ["Startet es, wenn ich mich anmelde?", "Ja, wenn du „Beim Anmelden öffnen“ unter Einstellungen › Allgemein aktivierst. Entfernen kannst du es auch unter Systemeinstellungen › Allgemein › Anmeldeobjekte."],
+        ["Ist es derselbe Rechner wie im Widget?", "Ja. Das Fenster, der Rechner in der Menüleiste und das Widget teilen sich einen Rechner: Eine Rechnung, die du an einer Stelle beginnst, geht an den anderen weiter."]
+      ]
+    }
+  },
+  "buy": {
+    "title": "WidgiCalc Preise: kostenlos, Extras einmal freischalten",
+    "description": "WidgiCalc ist kostenlos. Schalte vier weitere Stile, Extra-Tasten, Verlauf und Kurzbefehl einmalig für 2,99 € / 2,99 US$ frei. Alle Extras 14 Tage gratis.",
+    "h1": "Kostenlos nutzen. Einmal freischalten.",
+    "lead": "Der Rechner, das Widget und der Rechner in der Menüleiste sind kostenlos. In den ersten 14 Tagen sind alle Extras enthalten; danach behältst du sie mit einem einzigen Kauf. Kein Abo.",
+    "per": "Einmaliger Kauf. Der Preis enthält die Mehrwert- bzw. Umsatzsteuer, wo sie anfällt.",
+    "waiting": "Der Online-Kauf startet bald",
+    "tryFirst": "Der Download ist kostenlos und beginnt mit dem 14-tägigen Test aller Extras. Keine Karte nötig.",
+    "downloadLink": "<a href=\"/download\">WidgiCalc für Mac herunterladen</a> (macOS 15 oder neuer)",
+    "cards": [
+      ["Immer kostenlos", "Das Rechner-Widget, das Rechnerfenster und der Rechner in der Menüleiste, im Stil Graphite, mit Tausendertrennzeichen und festen Nachkommastellen."],
+      ["Die Freischaltung bringt", "Vier weitere Stile (Paper, Midnight, Retro und Forest) für Fenster und Widget, die Speicher-, Steuer-, 00- und Einsetzen-Tasten, den Verlauf, einen Tastaturkurzbefehl und „Über anderen Fenstern halten“."],
+      ["14 Tage alles", "Alle Extras funktionieren ab dem ersten Start 14 Tage lang, damit du siehst, was dir fehlen würde."],
+      ["Was du bekommst", "Einen Lizenzschlüssel, direkt nach dem Kauf per E-Mail. Setze ihn unter WidgiCalc › Einstellungen › Allgemein › Lizenzschlüssel eingeben ein."],
+      ["Alle deine Macs", "Nutze deine Lizenz auf jedem Mac, den du persönlich verwendest. Updates für WidgiCalc 1 sind inklusive."],
+      ["14 Tage Rückerstattung", "Nicht zufrieden? Innerhalb von 14 Tagen nach dem Kauf bekommst du dein Geld vollständig zurück. Siehe <a href=\"/refunds/\">Rückerstattungsrichtlinie</a>."]
+    ],
+    "waysTitle": "Zwei Wege zum Kauf",
+    "wayWeb": "<strong>Über diese Website</strong>: Lade WidgiCalc von widgicalc.app herunter und schalte es mit einem Lizenzschlüssel frei. Unser Bestellprozess wird von unserem Online-Händler Paddle.com abgewickelt, der für diese Bestellungen als Merchant of Record auftritt.",
+    "wayStore": "<strong>Über den Mac App Store</strong> (demnächst): Lade WidgiCalc kostenlos und kaufe die Freischaltung in der App. Die Zahlung übernimmt Apple.",
+    "smallKeys": "Ein Lizenzschlüssel schaltet die Version von widgicalc.app frei, ein Kauf im App Store die App-Store-Version. Käufe lassen sich nicht zwischen beiden übertragen.",
+    "smallTerms": "Erfordert macOS 15 oder neuer. Jede Person braucht eine eigene Lizenz. Mit dem Kauf stimmst du den <a href=\"/terms/\">Nutzungsbedingungen</a> und der <a href=\"/refunds/\">Rückerstattungsrichtlinie</a> zu. Fragen: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
+    "js": {
+      "buy": "WidgiCalc-Freischaltung kaufen",
+      "done": "Kauf abgeschlossen",
+      "sandbox": "Sandbox-Modus: nur Testkäufe. Verwende die Karte 4242 4242 4242 4242.",
+      "thanks": "Danke! Dein Lizenzschlüssel ist unterwegs{to}. Er kommt meist innerhalb einer Minute an; sieh im Spam-Ordner nach, falls du ihn nicht findest. Öffne in WidgiCalc Einstellungen › Allgemein, klicke auf „Lizenzschlüssel eingeben“ und setze ihn ein.",
+      "thanksTo": " an {email}"
+    }
+  },
+  "support": {
+    "title": "WidgiCalc Support: Widget, Tasten und Lizenz",
+    "description": "Hilfe zu WidgiCalc: Widget hinzufügen, abgeblendete Widgets, Stile, Ergebnisse kopieren, Tasten und Regeln, Testzeitraum, Lizenzschlüssel und Updates.",
+    "h1": "Support",
+    "intro": "Fragen, Probleme oder Ideen: Schreib an <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>. Gib bitte deine macOS-Version an.",
+    "sections": [
+      ["Widget hinzufügen", "<ol class=\"steps\"><li>Öffne WidgiCalc einmal.</li><li>Klicke bei gedrückter Taste „ctrl“ auf den Schreibtisch und wähle <strong>Widgets bearbeiten</strong>.</li><li>Suche nach <strong>WidgiCalc</strong> und zieh das Widget auf den Schreibtisch. Klickst du es stattdessen an, wird es zur Mitteilungszentrale hinzugefügt.</li></ol>"],
+      ["Das Widget sieht grau oder blass aus", "<p>macOS blendet Schreibtisch-Widgets ab, während eine andere App im Vordergrund ist. Damit sie in voller Farbe bleiben, öffne Systemeinstellungen › Schreibtisch &amp; Dock und stelle <strong>Widgets auf dem Schreibtisch abblenden</strong> auf „Nie“.</p>"],
+      ["Stil ändern", "<p>Öffne die Einstellungen von WidgiCalc und wähle unter „Stil“ Graphite, Paper, Midnight, Retro oder Forest. Das Widget zieht kurz darauf mit.</p>"],
+      ["Ergebnis kopieren", "<p>Klicke auf die Anzeige, im Widget oder in der App, um das Ergebnis zu kopieren. In der App kannst du außerdem jede Zeile im Verlauf anklicken, um sie zu kopieren.</p>"],
+      ["Tasten und Regeln", "<ul><li><strong>C</strong> löscht die Zahl, die du gerade eingibst; <strong>AC</strong> löscht alles. Die Taste ⌫ löscht die letzte Ziffer.</li><li>Punkt vor Strich: Mal und Geteilt kommen vor Plus und Minus, also 2 + 3 × 4 = 14.</li><li>Prozent nach + oder − ist ein Prozentsatz dessen, was davor steht: 100 + 15% = 115. Überall sonst teilt es durch 100.</li><li>Drücke erneut =, um die letzte Rechenoperation zu wiederholen.</li><li>Eine Division durch null zeigt „Nicht definiert“; drücke AC, um neu zu beginnen.</li></ul>"],
+      ["Kostenlose Version, Testzeitraum und Freischaltung", "<p>Der Rechner, das Widget und der Rechner in der Menüleiste sind kostenlos, im Stil Graphite. In den ersten 14 Tagen sind auch alle Extras enthalten: vier weitere Stile, die Speicher-, Steuer-, 00- und Einsetzen-Tasten, der Verlauf, ein Tastaturkurzbefehl und „Über anderen Fenstern halten“. Danach behältst du sie mit einer einmaligen Freischaltung. Siehe <a href=\"{p}/buy/\">Preise</a>.</p><ul><li><strong>Von widgicalc.app heruntergeladen:</strong> Kaufe auf der Seite <a href=\"{p}/buy/\">Preise</a>. Dein Lizenzschlüssel kommt innerhalb einer Minute per E-Mail (sieh auch im Spam-Ordner nach). Öffne in WidgiCalc Einstellungen › Allgemein, klicke auf <strong>Lizenzschlüssel eingeben</strong> und setze den ganzen Schlüssel ein. Derselbe Schlüssel funktioniert auf jedem Mac, den du persönlich verwendest.</li><li><strong>Aus dem Mac App Store:</strong> Klicke in WidgiCalc auf „Freischalten“. Auf einem anderen Mac oder nach einer Neuinstallation klickst du auf <strong>Kauf wiederherstellen</strong>.</li></ul><p>Ein Lizenzschlüssel schaltet die App-Store-Version nicht frei, und ein Kauf im App Store schaltet die Version von widgicalc.app nicht frei. Schlüssel verloren? Schreib uns mit der E-Mail-Adresse, mit der du gekauft hast.</p>"],
+      ["Updates", "<p>Die Version von widgicalc.app aktualisiert sich selbst: Wähle <strong>Nach Updates suchen</strong> im WidgiCalc-Menü oder lass sie automatisch suchen (Einstellungen › Allgemein). Die App-Store-Version wird über den App Store aktualisiert.</p>"]
+    ],
+    "faqLink": "Weitere Antworten in den <a href=\"{p}/faq/\">FAQ</a>."
+  },
+  "faq": {
+    "title": "WidgiCalc FAQ: Widget, Prozent, Stile und Datenschutz",
+    "description": "Antworten zu WidgiCalc, dem Rechner-Widget für Mac: Widget hinzufügen, Prozentrechnung, Stile, Testzeitraum, Datenschutz und Voraussetzungen.",
+    "h1": "Häufige Fragen",
+    "items": [
+      ["Was ist WidgiCalc?", "Ein Rechner für den Mac, der direkt in einem Schreibtisch-Widget, in der Menüleiste und in einem Fenster funktioniert. Du klickst die Tasten des Widgets direkt auf dem Schreibtisch oder in der Mitteilungszentrale, ohne eine App zu öffnen."],
+      ["Hat macOS ein Rechner-Widget?", "Nein. macOS hat die App „Rechner“ und schnelle Rechnungen in Spotlight, aber kein Widget, in dem du rechnen kannst. WidgiCalc bringt eins mit."],
+      ["Ist WidgiCalc kostenlos?", "Ja. Der Rechner, das Widget und der Rechner in der Menüleiste sind kostenlos. Vier weitere Stile, die Speicher-, Steuer-, 00- und Einsetzen-Tasten, der Verlauf, ein Tastaturkurzbefehl und „Über anderen Fenstern halten“ sind 14 Tage lang kostenlos, danach schaltest du sie einmalig für 2,99 € / 2,99 US$ frei. Kein Abo."],
+      ["Wie füge ich das Widget hinzu?", "Öffne WidgiCalc einmal, klicke bei gedrückter Taste „ctrl“ auf den Schreibtisch, wähle „Widgets bearbeiten“, suche nach WidgiCalc und zieh das Widget auf den Schreibtisch."],
+      ["Wie funktioniert Prozent?", "Nach + oder − ist Prozent ein Prozentsatz dessen, was davor steht: 100 + 15% = 115 und 100 − 20% = 80. Nach × oder ÷ oder allein teilt es durch 100: 100 × 20% = 20."],
+      ["Warum ist 0,1 + 0,2 genau 0,3?", "WidgiCalc rechnet mit exakten Dezimalzahlen, so wie du auf Papier rechnest, und zeigt deshalb nie 0,30000000000000004."],
+      ["Kann ich auf der Tastatur tippen?", "Im WidgiCalc-Fenster und im Rechner in der Menüleiste ja. macOS-Widgets nehmen keine Tastatureingaben an, deshalb klickst du im Widget die Tasten."],
+      ["Sendet WidgiCalc meine Berechnungen irgendwohin?", "Nein. Deine Berechnungen, dein Verlauf und deine Einstellungen bleiben auf deinem Mac. WidgiCalc sendet anonyme Nutzungsstatistiken, etwa welcher Stil verwendet wird und wie viele Tasten gedrückt wurden, aber nie eine Zahl oder ein Ergebnis. Du kannst sie unter Einstellungen › Allgemein ausschalten."],
+      ["Was brauche ich?", "Einen Mac mit macOS 15 oder neuer."],
+      ["Welche Sprachen spricht WidgiCalc?", "Englisch, Deutsch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Portugiesisch (Brasilien und Portugal) sowie vereinfachtes und traditionelles Chinesisch."]
+    ]
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden | WidgiCalc",
+    "h1": "Seite nicht gefunden",
+    "text": "Diese Seite gibt es nicht. Versuch es mit der <a href=\"{p}/\">Startseite</a> oder dem <a href=\"{p}/support/\">Support</a>."
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "oneLiner": "O WidgiCalc é uma calculadora para Mac que funciona diretamente num widget da secretária, na barra de menus e numa janela.",
+  "skip": "Saltar para o conteúdo",
+  "nav": {
+    "widget": "Widget",
+    "menubar": "Barra de menus",
+    "pricing": "Preço",
+    "faq": "Perguntas",
+    "support": "Suporte"
+  },
+  "footer": {
+    "home": "Início",
+    "pricing": "Preço",
+    "faq": "Perguntas frequentes",
+    "support": "Suporte",
+    "changelog": "Novidades",
+    "press": "Kit de imprensa",
+    "terms": "Termos",
+    "refunds": "Política de reembolso",
+    "privacy": "Política de privacidade",
+    "languageLabel": "Idioma",
+    "trademark": "Mac e macOS são marcas comerciais da Apple Inc. O WidgiCalc não está associado à Apple."
+  },
+  "cta": {
+    "download": "Descarregar para Mac",
+    "pricing": "Gratuito · Preço",
+    "note": "Gratuito, com todos os extras incluídos durante 14 dias. Requer macOS 15 ou posterior. Brevemente na Mac App Store.",
+    "appStoreAlt": "Descarregar na Mac App Store",
+    "bandTitle": "Ponha uma calculadora na sua secretária",
+    "bandText": "Descarregue o WidgiCalc, adicione o widget e clique nas teclas diretamente na secretária. Não é preciso conta."
+  },
+  "facts": {
+    "title": "O WidgiCalc num relance",
+    "rows": [
+      ["O que é", "Uma calculadora para Mac que funciona diretamente num widget da secretária, na barra de menus e numa janela."],
+      ["Onde funciona", "Um widget grande na secretária ou no Centro de notificações, uma janela e um ícone na barra de menus. Um atalho de teclado abre-a a partir de qualquer app."],
+      ["Cálculos", "Decimais exatos (0.1 + 0.2 = 0.3), multiplicação antes da adição, percentagens tal como as diz (100 + 15% = 115) e = outra vez para repetir."],
+      ["Preço", "Gratuito. Mais quatro estilos, teclas adicionais, histórico, o atalho e Manter sobre outras janelas são gratuitos durante 14 dias; depois, 2,99 € / 2,99 US$ numa única compra. Sem subscrição."],
+      ["Requisitos", "macOS 15 ou posterior. Apenas para Mac."],
+      ["Idiomas", "Inglês, alemão, espanhol, francês, italiano, japonês, coreano, português (Brasil e Portugal) e chinês simplificado e tradicional."],
+      ["Privacidade", "Os seus cálculos nunca saem do seu Mac. As estatísticas de utilização anónimas, que pode desativar, nunca incluem um número ou resultado."]
+    ]
+  },
+  "breadcrumbHome": "Início",
+  "lastUpdated": "Última atualização",
+  "home": {
+    "title": "WidgiCalc: widget de calculadora para Mac",
+    "description": "Uma calculadora a sério num widget do macOS: clique nas teclas na secretária ou no Centro de notificações. Também na barra de menus. Gratuito.",
+    "iconAlt": "Ícone da app WidgiCalc",
+    "h1": "Uma calculadora na sua secretária",
+    "lead": "O WidgiCalc é uma calculadora a sério num widget do macOS. Clique nas teclas diretamente na secretária ou no Centro de notificações: sem abrir nenhuma app, sem procurar nenhuma janela.",
+    "shotHeroAlt": "O widget do WidgiCalc na secretária do Mac a mostrar 1,250 × 12 = 15,000",
+    "cards": [
+      ["Está onde está a trabalhar", "O widget fica na secretária ou no Centro de notificações. A mesma calculadora abre-se a partir da barra de menus ou com um atalho de teclado."],
+      ["Funciona como espera", "Multiplicação antes da adição, percentagens que significam o que diz, = outra vez para repetir e decimais exatos: 0.1 + 0.2 dá 0.3."],
+      ["Rápida a clicar", "Cada tecla acende-se no momento em que clica, e todas as teclas premidas entram pela ordem certa, por mais depressa que escreva."],
+      ["Privada", "Os seus cálculos nunca saem do seu Mac. Apenas estatísticas de utilização anónimas, que pode desativar."]
+    ],
+    "whereTitle": "Três formas de a abrir",
+    "where": [
+      ["Na secretária", "Um widget grande cujas teclas clica exatamente onde está, ou no Centro de notificações.", "widget"],
+      ["A partir da barra de menus", "Clique no ícone para mostrar a calculadora e clique novamente para a ocultar. Ou utilize um atalho de teclado a partir de qualquer app.", "menubar"]
+    ],
+    "stylesTitle": "Cinco estilos",
+    "stylesText": "Graphite, Paper, Midnight, Retro e Forest. Escolha um na app e o widget acompanha. O Graphite é gratuito; os outros quatro vêm com o desbloqueio.",
+    "shotStylesAlt": "Os cinco estilos do WidgiCalc: Graphite, Paper, Midnight, Retro e Forest",
+    "howTitle": "Comece num minuto",
+    "howSteps": [
+      "Descarregue o WidgiCalc e mova-o para a pasta Aplicações.",
+      "Abra o WidgiCalc uma vez.",
+      "Clique na secretária com a tecla Control premida, escolha Editar widgets, procure WidgiCalc e arraste o widget para a secretária.",
+      "Clique nas teclas. Clique no visor para copiar o resultado."
+    ],
+    "faqTitle": "Perguntas",
+    "faqMore": "Mais perguntas e respostas"
+  },
+  "hubs": {
+    "widget": {
+      "title": "Widget de calculadora para Mac: teclas na secretária",
+      "description": "O macOS não tem widget de calculadora. O WidgiCalc acrescenta um: calculadora completa com teclas que clica na secretária ou no Centro de notificações.",
+      "h1": "Um widget de calculadora para Mac",
+      "answer": "O macOS não tem um widget de calculadora próprio. O WidgiCalc acrescenta um: um widget grande com teclado completo que clica diretamente na secretária ou no Centro de notificações, sem abrir nenhuma app. É gratuito e funciona no macOS 15 ou posterior.",
+      "imageAlt": "O widget de calculadora WidgiCalc na secretária do Mac",
+      "sections": [
+        ["O macOS tem um widget de calculadora?", "<p>Não. O macOS inclui a app Calculadora, e o Spotlight responde a uma conta rápida, mas não existe nenhum widget onde possa fazer cálculos. Os widgets do Mac só podiam mostrar informação até o macOS 14 lhes permitir ter botões. O WidgiCalc tira partido disso: cada tecla é um botão a sério no widget, por isso calcula sem abrir nada.</p>"],
+        ["Como adicionar o widget de calculadora à secretária", "<ol class=\"steps\"><li>Abra o WidgiCalc uma vez depois de o descarregar.</li><li>Clique na secretária com a tecla Control premida e escolha <strong>Editar widgets</strong>.</li><li>Procure <strong>WidgiCalc</strong> e arraste o widget para a secretária. Se clicar nele em vez de o arrastar, é adicionado ao Centro de notificações.</li></ol><p>O widget e a janela do WidgiCalc partilham a mesma calculadora, por isso um cálculo que comece num continua no outro.</p>"],
+        ["O que o widget consegue fazer", "<ul><li>O teclado completo: algarismos, + − × ÷, percentagem, ⌫, C e AC.</li><li>Decimais exatos: 0.1 + 0.2 dá 0.3, e não 0.30000000000000004.</li><li>Multiplicação e divisão antes da adição e da subtração: 2 + 3 × 4 = 14.</li><li>Percentagens tal como as diz: 100 + 15% = 115.</li><li>A expressão continua visível por cima do resultado.</li><li>Clique no visor para copiar o resultado.</li></ul>"],
+        ["Porque é que o meu widget aparece cinzento?", "<p>O macOS atenua os widgets da secretária enquanto outra app está em primeiro plano. Para manter a calculadora a cores, abra Definições do Sistema › Secretária e Dock e defina <strong>Atenuar widgets na secretária</strong> como Nunca. O widget também acompanha os aspetos colorido e transparente dos widgets do macOS.</p>"],
+        ["Estilos para o widget", "<p>Escolha Graphite, Paper, Midnight, Retro ou Forest na app e o widget acompanha num instante. O Graphite é gratuito; os outros quatro fazem parte do <a href=\"{p}/buy/\">desbloqueio único</a> e são gratuitos durante os primeiros 14 dias.</p>"]
+      ],
+      "faq": [
+        ["O widget do WidgiCalc é gratuito?", "Sim. O widget, a janela e a calculadora da barra de menus são gratuitos. Os extras (mais quatro estilos, teclas adicionais, histórico, o atalho de teclado e Manter sobre outras janelas) são gratuitos durante 14 dias; depois, um desbloqueio único de 2,99 €."],
+        ["Posso escrever números no widget?", "Os widgets do macOS não aceitam escrita, por isso clica nas teclas do widget. Para escrever com o teclado, abra a mesma calculadora na janela do WidgiCalc ou a partir da barra de menus."],
+        ["Que tamanhos de widget existem?", "Um: o tamanho grande, onde cabe o teclado completo em proporções reais."],
+        ["O widget funciona no Centro de notificações?", "Sim. Adicione-o à secretária ou ao Centro de notificações; funciona da mesma forma em ambos."]
+      ]
+    },
+    "menubar": {
+      "title": "Calculadora na barra de menus do Mac com atalho",
+      "description": "O WidgiCalc põe uma calculadora num ícone da barra de menus e num atalho de teclado do seu Mac, a mesma do widget. Gratuito no macOS 15 ou posterior.",
+      "h1": "Uma calculadora na barra de menus do Mac",
+      "answer": "O WidgiCalc põe uma calculadora atrás de um ícone na barra de menus do seu Mac: clique para a mostrar e clique novamente para a ocultar. Um atalho de teclado abre-a a partir de qualquer app, e escreve com o teclado. É a mesma calculadora do widget do WidgiCalc.",
+      "imageAlt": "A calculadora WidgiCalc nos seus cinco estilos",
+      "sections": [
+        ["Abra a calculadora a partir da barra de menus", "<p>Clique no ícone do WidgiCalc na barra de menus para mostrar a calculadora e clique novamente para a ocultar. Na primeira vez abre-se por baixo do ícone; mova-a para onde quiser e fica lá. O WidgiCalc pode aparecer na barra de menus, na Dock ou em ambas (Definições › Geral).</p>"],
+        ["Um atalho de teclado a partir de qualquer app", "<p>Escolha ⌃⌥Space ou ⌃⌥⌘C em Definições › Geral, e a calculadora aparece ou desaparece a partir de qualquer app. O atalho não precisa de autorização de Acessibilidade, e o WidgiCalc nunca observa o que escreve noutras apps.</p>"],
+        ["Escreva com o teclado", "<ul><li>Os algarismos, <strong>+ − * /</strong> e <strong>%</strong> funcionam como espera.</li><li>Return ou = dá o resultado; Esc ou C limpa.</li><li>Delete apaga o último algarismo.</li><li>⌘C copia o resultado e ⌘V cola um número em qualquer formato comum, como 1,234.50 ou 1.234,50.</li></ul>"],
+        ["Mantenha-a sempre à vista", "<p>Ative <strong>Manter sobre outras janelas</strong> e a calculadora continua visível enquanto trabalha noutra app, muito útil quando copia números de uma folha de cálculo ou de uma fatura.</p>"],
+        ["Teclas adicionais e histórico", "<p>Adicione teclas de memória (MC, MR, M−, M+), teclas de IVA (+IVA, −IVA) com a sua própria taxa, uma tecla 00 e uma tecla Colar por cima do teclado. O histórico guarda os seus últimos resultados; clique num para o copiar. Fazem parte do <a href=\"{p}/buy/\">desbloqueio único</a>, gratuito durante os primeiros 14 dias.</p>"]
+      ],
+      "faq": [
+        ["A calculadora da barra de menus é gratuita?", "Sim. A calculadora da barra de menus, a janela e o widget são gratuitos. O atalho de teclado, Manter sobre outras janelas, as teclas adicionais, o histórico e mais quatro estilos são gratuitos durante 14 dias; depois, um desbloqueio único de 2,99 €."],
+        ["O WidgiCalc funciona sem ícone na Dock?", "Sim. Desative Mostrar na Dock em Definições › Geral, e o WidgiCalc passa a funcionar apenas na barra de menus."],
+        ["Abre quando inicio sessão?", "Se ativar Abrir ao iniciar sessão em Definições › Geral. Também o pode remover em Definições do Sistema › Geral › Elementos de início de sessão."],
+        ["É a mesma calculadora do widget?", "Sim. A janela, a calculadora da barra de menus e o widget partilham a mesma calculadora: um cálculo que comece num continua nos outros."]
+      ]
+    }
+  },
+  "buy": {
+    "title": "Preço do WidgiCalc: gratuito, desbloqueie os extras uma vez",
+    "description": "O WidgiCalc é gratuito. Desbloqueie mais quatro estilos, teclas adicionais, histórico e atalhos por 2,99 € / 2,99 US$. Extras grátis durante 14 dias.",
+    "h1": "Gratuito. Desbloqueie uma vez.",
+    "lead": "A calculadora, o widget e a calculadora da barra de menus são gratuitos. Todos os extras estão incluídos nos primeiros 14 dias; depois, uma única compra mantém-nos. Sem subscrição.",
+    "per": "Compra única. O preço inclui IVA ou imposto sobre vendas, quando aplicável.",
+    "waiting": "A compra online abre em breve",
+    "tryFirst": "A transferência é gratuita e começa com o período experimental de 14 dias de todos os extras. Não é preciso cartão.",
+    "downloadLink": "<a href=\"/download\">Descarregue o WidgiCalc para Mac</a> (macOS 15 ou posterior)",
+    "cards": [
+      ["Sempre gratuito", "O widget de calculadora, a janela da calculadora e a calculadora da barra de menus, no estilo Graphite, com separadores de milhares e casas decimais fixas."],
+      ["O desbloqueio acrescenta", "Mais quatro estilos (Paper, Midnight, Retro e Forest) para a janela e o widget, as teclas de memória, IVA, 00 e Colar, o histórico, um atalho de teclado e Manter sobre outras janelas."],
+      ["14 dias com tudo", "Todos os extras funcionam desde a primeira abertura durante 14 dias, para que veja do que sentiria falta."],
+      ["O que recebe", "Uma chave de licença, enviada por e-mail logo após a compra. Cole-a em WidgiCalc › Definições › Geral › Introduzir chave de licença."],
+      ["Todos os seus Mac", "Utilize a sua licença em todos os Mac que usa pessoalmente. As atualizações do WidgiCalc 1 estão incluídas."],
+      ["Reembolso em 14 dias", "Não ficou satisfeito? Receba o reembolso total até 14 dias após a compra. Consulte a <a href=\"/refunds/\">Política de reembolso</a>."]
+    ],
+    "waysTitle": "Duas formas de comprar",
+    "wayWeb": "<strong>Neste site</strong>: descarregue o WidgiCalc em widgicalc.app e desbloqueie-o com uma chave de licença. O nosso processo de encomendas é conduzido pelo nosso revendedor online Paddle.com, que é o Merchant of Record (vendedor responsável) destas encomendas.",
+    "wayStore": "<strong>Na Mac App Store</strong> (brevemente): descarregue o WidgiCalc gratuitamente e compre o desbloqueio dentro da app. A Apple trata desse pagamento.",
+    "smallKeys": "Uma chave de licença desbloqueia a versão descarregada de widgicalc.app; uma compra na App Store desbloqueia a versão da App Store. As compras não passam de uma para a outra.",
+    "smallTerms": "Requer macOS 15 ou posterior. Cada pessoa precisa da sua própria licença. Ao comprar, aceita os <a href=\"/terms/\">Termos</a> e a <a href=\"/refunds/\">Política de reembolso</a>. Dúvidas: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
+    "js": {
+      "buy": "Comprar o desbloqueio do WidgiCalc",
+      "done": "Compra concluída",
+      "sandbox": "Modo sandbox: apenas compras de teste. Utilize o cartão 4242 4242 4242 4242.",
+      "thanks": "Obrigado! A sua chave de licença está a caminho{to}. Costuma chegar em menos de um minuto; se não a vir, verifique a pasta de spam. No WidgiCalc, abra Definições › Geral, clique em Introduzir chave de licença e cole-a.",
+      "thanksTo": " para {email}"
+    }
+  },
+  "support": {
+    "title": "Suporte do WidgiCalc: widget, teclas e licença",
+    "description": "Ajuda com o WidgiCalc: adicionar o widget, widgets atenuados, estilos, copiar resultados, teclas e regras, período experimental, licenças e atualizações.",
+    "h1": "Suporte",
+    "intro": "Dúvidas, problemas ou ideias: escreva para <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>. Indique a sua versão do macOS, por favor.",
+    "sections": [
+      ["Adicionar o widget", "<ol class=\"steps\"><li>Abra o WidgiCalc uma vez.</li><li>Clique na secretária com a tecla Control premida e escolha <strong>Editar widgets</strong>.</li><li>Procure <strong>WidgiCalc</strong> e arraste o widget para a secretária. Se clicar nele em vez de o arrastar, é adicionado ao Centro de notificações.</li></ol>"],
+      ["O widget aparece cinzento ou desbotado", "<p>O macOS atenua os widgets da secretária enquanto outra app está em primeiro plano. Para os manter a cores, abra Definições do Sistema › Secretária e Dock e defina <strong>Atenuar widgets na secretária</strong> como Nunca.</p>"],
+      ["Alterar o estilo", "<p>Abra as Definições do WidgiCalc e escolha Graphite, Paper, Midnight, Retro ou Forest em Estilo. O widget acompanha num instante.</p>"],
+      ["Copiar um resultado", "<p>Clique no visor, no widget ou na app, para copiar o resultado. Na app, clique em qualquer linha do Histórico para a copiar.</p>"],
+      ["Teclas e regras", "<ul><li><strong>C</strong> limpa o número que está a escrever; <strong>AC</strong> limpa tudo. A tecla ⌫ apaga o último algarismo.</li><li>A multiplicação e a divisão vêm antes da adição e da subtração: 2 + 3 × 4 = 14.</li><li>Uma percentagem depois de + ou − é uma percentagem do que vem antes: 100 + 15% = 115. Em qualquer outro caso, divide por 100.</li><li>Prima = outra vez para repetir a última operação.</li><li>Dividir por zero mostra Indefinido; prima AC para recomeçar.</li></ul>"],
+      ["Versão gratuita, período experimental e desbloqueio", "<p>A calculadora, o widget e a calculadora da barra de menus são gratuitos, no estilo Graphite. Durante os primeiros 14 dias, todos os extras também estão incluídos: mais quatro estilos, as teclas de memória, IVA, 00 e Colar, o histórico, um atalho de teclado e Manter sobre outras janelas. Depois, um desbloqueio único mantém-nos. Consulte o <a href=\"{p}/buy/\">Preço</a>.</p><ul><li><strong>Descarregado de widgicalc.app:</strong> compre na página <a href=\"{p}/buy/\">Preço</a>. A sua chave de licença chega por e-mail em menos de um minuto (verifique a pasta de spam). No WidgiCalc, abra Definições › Geral, clique em <strong>Introduzir chave de licença</strong> e cole a chave completa. A mesma chave funciona em todos os Mac que usa pessoalmente.</li><li><strong>Na Mac App Store:</strong> clique em Desbloquear no WidgiCalc. Noutro Mac, ou depois de reinstalar, clique em <strong>Restaurar compra</strong>.</li></ul><p>Uma chave de licença não desbloqueia a versão da App Store, e uma compra na App Store não desbloqueia a versão de widgicalc.app. Perdeu a chave? Escreva-nos a partir do endereço de e-mail com que fez a compra.</p>"],
+      ["Atualizações", "<p>A versão de widgicalc.app atualiza-se sozinha: escolha <strong>Procurar atualizações</strong> no menu WidgiCalc ou deixe-a verificar automaticamente (Definições › Geral). A versão da App Store é atualizada pela App Store.</p>"]
+    ],
+    "faqLink": "Mais respostas nas <a href=\"{p}/faq/\">perguntas frequentes</a>."
+  },
+  "faq": {
+    "title": "Perguntas sobre o WidgiCalc: widget, percentagem e mais",
+    "description": "Respostas sobre o WidgiCalc, o widget de calculadora para Mac: como adicioná-lo, percentagens, estilos, período experimental, privacidade e requisitos.",
+    "h1": "Perguntas frequentes",
+    "items": [
+      ["O que é o WidgiCalc?", "Uma calculadora para Mac que funciona diretamente num widget da secretária, na barra de menus e numa janela. Clica nas teclas do widget diretamente na secretária ou no Centro de notificações, sem abrir nenhuma app."],
+      ["O macOS tem um widget de calculadora?", "Não. O macOS tem a app Calculadora e contas rápidas no Spotlight, mas nenhum widget onde possa fazer cálculos. O WidgiCalc acrescenta um."],
+      ["O WidgiCalc é gratuito?", "Sim. A calculadora, o widget e a calculadora da barra de menus são gratuitos. Mais quatro estilos, as teclas de memória, IVA, 00 e Colar, o histórico, um atalho de teclado e Manter sobre outras janelas são gratuitos durante 14 dias; depois, um desbloqueio único de 2,99 € / 2,99 US$. Sem subscrição."],
+      ["Como adiciono o widget?", "Abra o WidgiCalc uma vez, clique na secretária com a tecla Control premida, escolha Editar widgets, procure WidgiCalc e arraste o widget para a secretária."],
+      ["Como funcionam as percentagens?", "Depois de + ou −, a percentagem é uma percentagem do que vem antes: 100 + 15% = 115 e 100 − 20% = 80. Depois de × ou ÷, ou sozinha, divide por 100: 100 × 20% = 20."],
+      ["Porque é que 0.1 + 0.2 dá exatamente 0.3?", "O WidgiCalc calcula com decimais exatos, como faria em papel, por isso nunca mostra 0.30000000000000004."],
+      ["Posso escrever com o teclado?", "Na janela do WidgiCalc e na calculadora da barra de menus, sim. Os widgets do macOS não aceitam escrita, por isso no widget clica nas teclas."],
+      ["O WidgiCalc envia os meus cálculos para algum lado?", "Não. Os seus cálculos, o histórico e as definições ficam no seu Mac. O WidgiCalc envia estatísticas de utilização anónimas, como o estilo utilizado e quantas teclas foram premidas, nunca um número ou resultado, e pode desativá-las em Definições › Geral."],
+      ["De que preciso?", "Um Mac com macOS 15 ou posterior."],
+      ["Em que idiomas está o WidgiCalc?", "Inglês, alemão, espanhol, francês, italiano, japonês, coreano, português (Brasil e Portugal) e chinês simplificado e tradicional."]
+    ]
+  },
+  "notFound": {
+    "title": "Página não encontrada | WidgiCalc",
+    "h1": "Página não encontrada",
+    "text": "Esta página não existe. Experimente a <a href=\"{p}/\">página inicial</a> ou o <a href=\"{p}/support/\">Suporte</a>."
+  }
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>WidgiCalc</title>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Sun, 29 Nov 2026 16:18:49 +0100</pubDate>
+            <link>https://widgicalc.app/</link>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+  <li>The first version of WidgiCalc you can download from widgicalc.app.</li>
+  <li>The calculator, the widget and the menu bar calculator are free. For 14 days every extra is included too: four more styles, the memory, tax, 00 and paste keys, history, a keyboard shortcut and Keep on Top. After that, a one-time unlock keeps them.</li>
+  <li>WidgiCalc can show in the menu bar, the Dock or both, and stay on top of other windows.</li>
+  <li>The trial, unlock and license key screens are now in all of WidgiCalc's languages.</li>
+  <li>Typing in the unlock and license key windows no longer changes the calculation.</li>
+</ul>
+]]></description>
+            <enclosure url="https://downloads.widgicalc.app/WidgiCalc-1.1.0-23.dmg" length="3948091" type="application/octet-stream" sparkle:edSignature="QQUsItbsoUUAWt6GuQBB7q5zl4925PSagUQgORnHP5RHZ02Uz2+fISJWbdzvn206fy5Rbec9b6enzdJtIu6jAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://downloads.widgicalc.app/WidgiCalc23-22.delta" sparkle:deltaFrom="22" length="63070" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8txzg2HnGsHIz5l9zY6FY0UaG5Ooa+HHeT4PFYajyqSADQtBPH/9BR6ElhxPtGHY2GkBKbjLLwDf7Ojvty58AA=="/>
+                <enclosure url="https://downloads.widgicalc.app/WidgiCalc23-20.delta" sparkle:deltaFrom="20" length="95190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+ix2ibwSWWR4dCOpdLMRLCqxVK9XwhUgaIK+ePXKF3z5Ooz3fieP6w4h+MK0kngP4Nrx8LS90TqCRaHYpb4RDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Sun, 29 Nov 2026 16:07:24 +0100</pubDate>
+            <link>https://widgicalc.app/</link>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+  <li>The first version of WidgiCalc you can download from widgicalc.app.</li>
+  <li>The calculator, the widget and the menu bar calculator are free. For 14 days every extra is included too: four more styles, the memory, tax, 00 and paste keys, history, a keyboard shortcut and Keep on Top. After that, a one-time unlock keeps them.</li>
+  <li>WidgiCalc can show in the menu bar, the Dock or both, and stay on top of other windows.</li>
+  <li>The trial, unlock and license key screens are now in all of WidgiCalc's languages.</li>
+</ul>
+]]></description>
+            <enclosure url="https://downloads.widgicalc.app/WidgiCalc-1.1.0-22.dmg" length="3946610" type="application/octet-stream" sparkle:edSignature="5HPI0zLHVsgSePdFydQpc1ikhFQ7M17HCUBCINlu1YxBeay9j0tEKqQlPxcCBoVSRgPmfe+1kfuQnTFiVQhYAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://downloads.widgicalc.app/WidgiCalc22-20.delta" sparkle:deltaFrom="20" length="44998" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4hI+r/idkFq7Bft7TB7Mf8ht5BkbZceP5OPx51GOvq6Ylk/nq8hCho1rMW5fAL3XSXo4jfE/QBFC14/6qpL7DQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.1.0</title>
+            <pubDate>Sun, 29 Nov 2026 15:01:40 +0100</pubDate>
+            <link>https://widgicalc.app/</link>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+  <li>The first version of WidgiCalc you can download from widgicalc.app.</li>
+  <li>The calculator, the widget and the menu bar calculator are free. For 14 days every extra is included too: four more styles, the memory, tax, 00 and paste keys, history, a keyboard shortcut and Keep on Top. After that, a one-time unlock keeps them.</li>
+  <li>WidgiCalc can show in the menu bar, the Dock or both, and stay on top of other windows.</li>
+</ul>
+]]></description>
+            <enclosure url="https://downloads.widgicalc.app/WidgiCalc-1.1.0-20.dmg" length="3919764" type="application/octet-stream" sparkle:edSignature="foi6aPgmwGg81AQUOU+SiCKpv3SXctRh7Ts/DUwFCI65AHudn+I3aCLUeEiBdyGAjTr2MM12LYXssUWE/80LBA=="/>
+        </item>
+    </channel>
+</rss>

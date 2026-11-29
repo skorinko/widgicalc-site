@@ -1,0 +1,187 @@
+{
+  "oneLiner": "WidgiCalc is a Mac calculator that works right inside a desktop widget, in the menu bar and in a window.",
+  "skip": "Skip to content",
+  "nav": {
+    "widget": "Widget",
+    "menubar": "Menu bar",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "support": "Support"
+  },
+  "footer": {
+    "home": "Home",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "support": "Support",
+    "changelog": "What's new",
+    "press": "Press kit",
+    "terms": "Terms",
+    "refunds": "Refund Policy",
+    "privacy": "Privacy Policy",
+    "languageLabel": "Language",
+    "trademark": "Mac and macOS are trademarks of Apple Inc. WidgiCalc is not affiliated with Apple."
+  },
+  "cta": {
+    "download": "Download for Mac",
+    "pricing": "Free · Pricing",
+    "note": "Free, with every extra included for 14 days. Requires macOS 15 or later. Coming soon to the Mac App Store.",
+    "appStoreAlt": "Download on the Mac App Store",
+    "bandTitle": "Put a calculator on your desktop",
+    "bandText": "Download WidgiCalc, add the widget, and click its keys right on your desktop. No account needed."
+  },
+  "facts": {
+    "title": "WidgiCalc at a glance",
+    "rows": [
+      ["What it is", "A Mac calculator that works right inside a desktop widget, in the menu bar and in a window."],
+      ["Where it works", "A large desktop or Notification Center widget, a window, and a menu bar icon. A keyboard shortcut opens it from any app."],
+      ["Arithmetic", "Exact decimals (0.1 + 0.2 = 0.3), multiplication before addition, percent the way you say it (100 + 15% = 115), and = again to repeat."],
+      ["Price", "Free. Four more styles, extra keys, history, the shortcut and Keep on Top are free for 14 days, then €2.99 / US$2.99 once. No subscription."],
+      ["Requirements", "macOS 15 or later. Mac only."],
+      ["Languages", "English, German, Spanish, French, Italian, Japanese, Korean, Portuguese (Brazil and Portugal), and Simplified and Traditional Chinese."],
+      ["Privacy", "Your calculations never leave your Mac. Anonymous usage statistics, which you can turn off, never include a number or result."]
+    ]
+  },
+  "breadcrumbHome": "Home",
+  "lastUpdated": "Last updated",
+  "home": {
+    "title": "WidgiCalc: Calculator Widget for Mac",
+    "description": "A real calculator in a macOS widget: click its keys right on your desktop or in Notification Center. Also in the menu bar and a window. Free.",
+    "iconAlt": "WidgiCalc app icon",
+    "h1": "A calculator on your desktop",
+    "lead": "WidgiCalc is a real calculator in a macOS widget. Click its keys right on your desktop or in Notification Center: no app to open, no window to find.",
+    "shotHeroAlt": "The WidgiCalc widget on the Mac desktop showing 1,250 × 12 = 15,000",
+    "cards": [
+      ["Works where you are", "The widget sits on your desktop or in Notification Center. The same calculator opens from the menu bar or with a keyboard shortcut."],
+      ["Works the way you expect", "Multiplication before addition, percent that means what you say, = again to repeat, and exact decimals: 0.1 + 0.2 is 0.3."],
+      ["Fast to click", "Every key lights up the moment you click it, and every press lands in order however fast you type."],
+      ["Private", "Your calculations never leave your Mac. Only anonymous usage statistics, which you can turn off."]
+    ],
+    "whereTitle": "Three ways to open it",
+    "where": [
+      ["On the desktop", "A large widget whose keys you click right where it sits, or in Notification Center.", "widget"],
+      ["From the menu bar", "Click the icon to show the calculator, click again to hide it. Or use a keyboard shortcut from any app.", "menubar"]
+    ],
+    "stylesTitle": "Five styles",
+    "stylesText": "Graphite, Paper, Midnight, Retro and Forest. Pick one in the app and the widget follows. Graphite is free; the other four come with the unlock.",
+    "shotStylesAlt": "The five WidgiCalc styles: Graphite, Paper, Midnight, Retro and Forest",
+    "howTitle": "Get started in a minute",
+    "howSteps": [
+      "Download WidgiCalc and move it to your Applications folder.",
+      "Open WidgiCalc once.",
+      "Control-click the desktop, choose Edit Widgets, search for WidgiCalc and drag the widget onto the desktop.",
+      "Click its keys. Click the display to copy the result."
+    ],
+    "faqTitle": "Questions",
+    "faqMore": "More questions and answers"
+  },
+  "hubs": {
+    "widget": {
+      "title": "Calculator Widget for Mac: Click Keys on Your Desktop",
+      "description": "macOS has no calculator widget. WidgiCalc adds one: a full calculator whose keys you click right on the desktop or in Notification Center.",
+      "h1": "A calculator widget for Mac",
+      "answer": "macOS has no calculator widget of its own. WidgiCalc adds one: a large widget with a full keypad that you click right on your desktop or in Notification Center, with no app to open. It's free, and it works on macOS 15 and later.",
+      "imageAlt": "The WidgiCalc calculator widget on the Mac desktop",
+      "sections": [
+        ["Does macOS have a calculator widget?", "<p>No. macOS comes with the Calculator app, and Spotlight can answer a quick sum, but there is no widget you can calculate in. Widgets on the Mac could only show information until macOS 14 let them have buttons. WidgiCalc uses that: each key is a real button in the widget, so you calculate without opening anything.</p>"],
+        ["How to add the calculator widget to your desktop", "<ol class=\"steps\"><li>Open WidgiCalc once after you download it.</li><li>Control-click the desktop and choose <strong>Edit Widgets</strong>.</li><li>Search for <strong>WidgiCalc</strong> and drag the widget onto the desktop. Click it instead to add it to Notification Center.</li></ol><p>The widget and the WidgiCalc window share one calculator, so a sum you start in one continues in the other.</p>"],
+        ["What the widget can do", "<ul><li>The full keypad: digits, + − × ÷, percent, ⌫, C and AC.</li><li>Exact decimals: 0.1 + 0.2 gives 0.3, not 0.30000000000000004.</li><li>Multiplication and division before addition and subtraction: 2 + 3 × 4 = 14.</li><li>Percent the way you say it: 100 + 15% = 115.</li><li>The expression stays visible above the result.</li><li>Click the display to copy the result.</li></ul>"],
+        ["Why does my widget look grey?", "<p>macOS dims desktop widgets while another app is in front. To keep the calculator in full color, open System Settings › Desktop &amp; Dock and set <strong>Dim widgets on desktop</strong> to Never. The widget also follows the tinted and clear widget looks of macOS.</p>"],
+        ["Styles for the widget", "<p>Pick Graphite, Paper, Midnight, Retro or Forest in the app, and the widget follows within a moment. Graphite is free; the other four are part of the <a href=\"{p}/buy/\">one-time unlock</a>, and free for the first 14 days.</p>"]
+      ],
+      "faq": [
+        ["Is the WidgiCalc widget free?", "Yes. The widget, the window and the menu bar calculator are free. The extras (four more styles, extra keys, history, the keyboard shortcut and Keep on Top) are free for 14 days, then a one-time €2.99 unlock."],
+        ["Can I type numbers into the widget?", "macOS widgets can't take typing, so you click the widget's keys. To type on the keyboard, open the same calculator in the WidgiCalc window or from the menu bar."],
+        ["Which widget sizes are there?", "One: the large size, which fits the full keypad at real proportions."],
+        ["Does the widget work in Notification Center?", "Yes. Add it to the desktop or to Notification Center; it works the same in both."]
+      ]
+    },
+    "menubar": {
+      "title": "Menu Bar Calculator for Mac with a Keyboard Shortcut",
+      "description": "WidgiCalc puts a calculator behind a menu bar icon and a keyboard shortcut on your Mac, the same one as its desktop widget. Free on macOS 15 and later.",
+      "h1": "A menu bar calculator for Mac",
+      "answer": "WidgiCalc puts a calculator behind an icon in your Mac's menu bar: click it to show the calculator, click again to hide it. A keyboard shortcut opens it from any app, and you type on your keyboard. It's the same calculator as the WidgiCalc widget.",
+      "imageAlt": "The WidgiCalc calculator in its five styles",
+      "sections": [
+        ["Open the calculator from the menu bar", "<p>Click the WidgiCalc icon in the menu bar to show the calculator, and click it again to hide it. The calculator opens under the icon the first time; move it anywhere and it stays there. WidgiCalc can show in the menu bar, the Dock or both (Settings › General).</p>"],
+        ["A keyboard shortcut from any app", "<p>Choose ⌃⌥Space or ⌃⌥⌘C in Settings › General, and the calculator shows or hides from any app. The shortcut needs no Accessibility permission, and WidgiCalc never watches what you type in other apps.</p>"],
+        ["Type on your keyboard", "<ul><li>Digits, <strong>+ − * /</strong> and <strong>%</strong> work as you'd expect.</li><li>Return or = gives the result; Escape or C clears.</li><li>Delete removes the last digit.</li><li>⌘C copies the result and ⌘V pastes a number, in any common format such as 1,234.50 or 1.234,50.</li></ul>"],
+        ["Keep it on top", "<p>Turn on <strong>Keep on top of other windows</strong>, and the calculator stays visible while you work in another app, handy when you copy numbers from a spreadsheet or an invoice.</p>"],
+        ["Extra keys and history", "<p>Add memory keys (MC, MR, M−, M+), tax keys (+Tax, −Tax) with your own rate, a 00 key and a paste key above the keypad. The history keeps your last results; click one to copy it. These are part of the <a href=\"{p}/buy/\">one-time unlock</a>, free for the first 14 days.</p>"]
+      ],
+      "faq": [
+        ["Is the menu bar calculator free?", "Yes. The menu bar calculator, the window and the widget are free. The keyboard shortcut, Keep on Top, extra keys, history and four more styles are free for 14 days, then a one-time €2.99 unlock."],
+        ["Can WidgiCalc run without a Dock icon?", "Yes. Turn off Show in Dock in Settings › General, and WidgiCalc runs in the menu bar only."],
+        ["Does it start when I log in?", "If you turn on Open at login in Settings › General. You can remove it in System Settings › General › Login Items too."],
+        ["Is it the same calculator as the widget?", "Yes. The window, the menu bar calculator and the widget share one calculator: a sum you start in one continues in the others."]
+      ]
+    }
+  },
+  "buy": {
+    "title": "WidgiCalc Pricing: Free, Unlock the Extras Once",
+    "description": "WidgiCalc is free to use. Unlock four more styles, extra keys, history and shortcuts once for €2.99 / US$2.99. Every extra is free for 14 days.",
+    "h1": "Free to use. Unlock once.",
+    "lead": "The calculator, the widget and the menu bar calculator are free. Every extra is included for the first 14 days; after that, one purchase keeps them. No subscription.",
+    "per": "One-time purchase. Price includes VAT or sales tax where it applies.",
+    "waiting": "Online checkout opens soon",
+    "tryFirst": "The download is free and starts with the 14-day trial of every extra. No card needed.",
+    "downloadLink": "<a href=\"/download\">Download WidgiCalc for Mac</a> (macOS 15 or later)",
+    "cards": [
+      ["Always free", "The calculator widget, the calculator window and the menu bar calculator, in the Graphite style, with thousands separators and fixed decimals."],
+      ["The unlock adds", "Four more styles (Paper, Midnight, Retro and Forest) for the window and the widget, the memory, tax, 00 and paste keys, history, a keyboard shortcut and Keep on Top."],
+      ["14 days of everything", "Every extra works from the first launch for 14 days, so you can see what you would miss."],
+      ["What you get", "A license key, sent by email right after purchase. Paste it into WidgiCalc › Settings › General › Enter License Key."],
+      ["All your Macs", "Use your license on every Mac you personally use. Updates to WidgiCalc 1 are included."],
+      ["14-day refund", "Not happy? Get a full refund within 14 days of purchase. See the <a href=\"/refunds/\">Refund Policy</a>."]
+    ],
+    "waysTitle": "Two ways to buy",
+    "wayWeb": "<strong>From this website</strong>: download WidgiCalc from widgicalc.app and unlock it with a license key. Our order process is conducted by our online reseller Paddle.com, who is the Merchant of Record for these orders.",
+    "wayStore": "<strong>From the Mac App Store</strong> (coming soon): download WidgiCalc free and buy the unlock inside the app. Apple handles that payment.",
+    "smallKeys": "A license key unlocks the version downloaded from widgicalc.app; an App Store purchase unlocks the App Store version. Purchases don't move between the two.",
+    "smallTerms": "Requires macOS 15 or later. Each person needs their own license. By buying you agree to the <a href=\"/terms/\">Terms</a> and <a href=\"/refunds/\">Refund Policy</a>. Questions: <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>.",
+    "js": {
+      "buy": "Buy the WidgiCalc Unlock",
+      "done": "Purchase complete",
+      "sandbox": "Sandbox mode: test purchases only. Use card 4242 4242 4242 4242.",
+      "thanks": "Thank you! Your license key is on its way{to}. It usually arrives within a minute; check your spam folder if you don't see it. In WidgiCalc, open Settings › General, click Enter License Key and paste it.",
+      "thanksTo": " to {email}"
+    }
+  },
+  "support": {
+    "title": "WidgiCalc Support: Widget, Keys and License",
+    "description": "Help with WidgiCalc: adding the widget, dimmed widgets, styles, copying results, keys and rules, the free trial, license keys and updates.",
+    "h1": "Support",
+    "intro": "Questions, problems or ideas: write to <a href=\"mailto:macapps.support@icloud.com\">macapps.support@icloud.com</a>. Please include your macOS version.",
+    "sections": [
+      ["Add the widget", "<ol class=\"steps\"><li>Open WidgiCalc once.</li><li>Control-click the desktop and choose <strong>Edit Widgets</strong>.</li><li>Search for <strong>WidgiCalc</strong> and drag the widget onto the desktop. Clicking it instead adds it to Notification Center.</li></ol>"],
+      ["The widget looks grey or faded", "<p>macOS dims desktop widgets while another app is in front. To keep them in full color, open System Settings › Desktop &amp; Dock and set <strong>Dim widgets on desktop</strong> to Never.</p>"],
+      ["Change the style", "<p>Open WidgiCalc's Settings and pick Graphite, Paper, Midnight, Retro or Forest under Style. The widget follows within a moment.</p>"],
+      ["Copy a result", "<p>Click the display, in the widget or in the app, to copy the result. In the app, click any line in History to copy it.</p>"],
+      ["Keys and rules", "<ul><li><strong>C</strong> clears the number you are typing; <strong>AC</strong> clears everything. The ⌫ key deletes the last digit.</li><li>Multiplication and division come before addition and subtraction: 2 + 3 × 4 = 14.</li><li>Percent after + or − is a percent of what comes before it: 100 + 15% = 115. Anywhere else it divides by 100.</li><li>Press = again to repeat the last operation.</li><li>Dividing by zero shows Undefined; press AC to start again.</li></ul>"],
+      ["Free version, trial and unlock", "<p>The calculator, the widget and the menu bar calculator are free, in the Graphite style. For the first 14 days every extra is included too: four more styles, the memory, tax, 00 and paste keys, history, a keyboard shortcut and Keep on Top. After that, a one-time unlock keeps them. See <a href=\"{p}/buy/\">Pricing</a>.</p><ul><li><strong>Downloaded from widgicalc.app:</strong> buy on the <a href=\"{p}/buy/\">Pricing</a> page. Your license key arrives by email within a minute (check your spam folder). In WidgiCalc, open Settings › General, click <strong>Enter License Key</strong> and paste the whole key. The same key works on every Mac you personally use.</li><li><strong>From the Mac App Store:</strong> click Unlock in WidgiCalc. On another Mac, or after reinstalling, click <strong>Restore Purchase</strong>.</li></ul><p>A license key doesn't unlock the App Store version, and an App Store purchase doesn't unlock the version from widgicalc.app. Lost your key? Write to us with the email address you bought with.</p>"],
+      ["Updates", "<p>The version from widgicalc.app updates itself: choose <strong>Check for Updates</strong> in the WidgiCalc menu, or let it check automatically (Settings › General). The App Store version is updated by the App Store.</p>"]
+    ],
+    "faqLink": "More answers in the <a href=\"{p}/faq/\">FAQ</a>."
+  },
+  "faq": {
+    "title": "WidgiCalc FAQ: Widget, Percent, Styles and Privacy",
+    "description": "Answers about WidgiCalc, the calculator widget for Mac: how to add it, how percent works, styles, the free trial, privacy and requirements.",
+    "h1": "Frequently asked questions",
+    "items": [
+      ["What is WidgiCalc?", "A Mac calculator that works right inside a desktop widget, in the menu bar and in a window. You click the widget's keys right on your desktop or in Notification Center, with no app to open."],
+      ["Does macOS have a calculator widget?", "No. macOS has the Calculator app and quick sums in Spotlight, but no widget you can calculate in. WidgiCalc adds one."],
+      ["Is WidgiCalc free?", "Yes. The calculator, the widget and the menu bar calculator are free. Four more styles, the memory, tax, 00 and paste keys, history, a keyboard shortcut and Keep on Top are free for 14 days, then a one-time unlock of €2.99 / US$2.99. No subscription."],
+      ["How do I add the widget?", "Open WidgiCalc once, Control-click the desktop, choose Edit Widgets, search for WidgiCalc and drag the widget onto the desktop."],
+      ["How does percent work?", "After + or −, percent is a percent of what comes before it: 100 + 15% = 115 and 100 − 20% = 80. After × or ÷, or on its own, it divides by 100: 100 × 20% = 20."],
+      ["Why is 0.1 + 0.2 exactly 0.3?", "WidgiCalc calculates with exact decimals, as you would on paper, so it never shows 0.30000000000000004."],
+      ["Can I type on my keyboard?", "In the WidgiCalc window and the menu bar calculator, yes. macOS widgets can't take typing, so in the widget you click the keys."],
+      ["Does WidgiCalc send my calculations anywhere?", "No. Your calculations, history and settings stay on your Mac. WidgiCalc sends anonymous usage statistics, such as which style is used and how many keys were pressed, never a number or result, and you can turn them off in Settings › General."],
+      ["What do I need?", "A Mac with macOS 15 or later."],
+      ["Which languages does WidgiCalc speak?", "English, German, Spanish, French, Italian, Japanese, Korean, Portuguese (Brazil and Portugal), and Simplified and Traditional Chinese."]
+    ]
+  },
+  "notFound": {
+    "title": "Page not found | WidgiCalc",
+    "h1": "Page not found",
+    "text": "This page doesn't exist. Try the <a href=\"{p}/\">home page</a> or <a href=\"{p}/support/\">Support</a>."
+  }
+}
